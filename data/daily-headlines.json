@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-05",
-  "generatedAt": "2026-12-04T20:43:28.464Z",
+  "generatedAt": "2026-12-05T07:34:30.557Z",
   "retentionDays": 10,
   "categories": [
     {
@@ -70,6 +70,15 @@
       "description": "美股指数、科技公司、美联储与全球资金动态，优先来自财联社公开电报。",
       "items": [
         {
+          "title": "委员会表示，黄仁勋将在 12 月 10 日闭门众议院情报听证会上作证",
+          "summary": "Nvidia 首席执行官黄仁勋因与一名涉嫌中国间谍的丑闻而卷入丑闻，这名间谍是 Nvidia 客户 Megaspeed 的高管。",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108563546-17963105322026-12-03t150642z_974977801_rc2e0pah02iy_rtrmadp_0_nvidia-ceo-congress.jpeg?v=1796423713&w=1920&h=1080",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
+        },
+        {
           "title": "特朗普：美联储必须降低利率",
           "summary": "财联社12月5日电，美国总统特朗普表示，美联储必须降低利率。",
           "source": "财联社电报",
@@ -113,15 +122,6 @@
           "image": "https://image.cnbcfm.com/api/v1/image/108558356-1795529115951-gettyimages-2194532860-250121corumdougcollinsconfirmation-006.jpeg?v=1795529140&w=1920&h=1080",
           "time": "12/04",
           "fetchedAt": "2026-12-04T20:43:28.464Z"
-        },
-        {
-          "title": "“你出卖了你的国家”：英伟达首席执行官参议院听证会的六点要点",
-          "summary": "尽管特朗普在Truth Social上插话称赞这位英伟达首席执行官并反击民主党，但黄仁勋却受到了两党参议员的严厉对待。",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108563750-1796333848085-108563750-1796317024272-gettyimages-2307454543-NVIDIA_SENATE.jpeg?v=1796333878&w=1920&h=1080",
-          "time": "12/04",
-          "fetchedAt": "2026-12-04T07:50:32.508Z"
         }
       ]
     },
@@ -130,6 +130,42 @@
       "label": "中东",
       "description": "中东安全局势、外交进展、能源运输与市场影响，优先来自财联社公开电报。",
       "items": [
+        {
+          "title": "伊朗伊斯兰革命卫队称扣押一艘美军无人舰艇",
+          "summary": "【伊朗伊斯兰革命卫队称扣押一艘美军无人舰艇】财联社12月5日电，伊朗伊斯兰革命卫队海军宣布，前一晚，革命卫队海军部队在一次情报与作战行动中，成功扣押了一艘美国无人舰艇。",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2553848",
+          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
+          "time": "12/05 15:27",
+          "fetchedAt": "2026-12-05T07:27:51.000Z"
+        },
+        {
+          "title": "伊朗称击落美军F-16战机",
+          "summary": "【伊朗称击落美军F-16战机】财联社12月5日电，据伊朗媒体5日报道，伊朗军方称击落一架美军F-16战机。据美国媒体4日报道，美军一架F-16战机在霍尔木兹海峡附近坠毁，飞行员被一艘美国无人艇救起。",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2553831",
+          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
+          "time": "12/05 14:26",
+          "fetchedAt": "2026-12-05T06:26:29.000Z"
+        },
+        {
+          "title": "伊朗总统说伊朗从未离开过谈判桌",
+          "summary": "【伊朗总统说伊朗从未离开过谈判桌】当地时间12月4日，伊朗总统佩泽希齐扬出席第18届中西亚经济合作组织峰会并发表讲话。他说伊朗在强调自身合法自卫权的同时，仍坚持和平解决争端，前提是美方须遵守法律框架。伊朗已做好对话准备，从未离开过谈...",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2553822",
+          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
+          "time": "12/05 13:38",
+          "fetchedAt": "2026-12-05T05:38:15.000Z"
+        },
+        {
+          "title": "美副总统会见卡塔尔与阿联酋官员 讨论对伊沟通渠道",
+          "summary": "【美副总统会见卡塔尔与阿联酋官员 讨论对伊沟通渠道】财联社12月5日电，据美国方面4日援引美国官员的话称，美国副总统万斯3日在白宫会见了卡塔尔和阿联酋高级官员，就与伊朗的沟通渠道进行协调。据悉，尽管美伊之间目前并未进行任何实质性谈判...",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2553815",
+          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
+          "time": "12/05 12:45",
+          "fetchedAt": "2026-12-05T04:45:14.000Z"
+        },
         {
           "title": "胡塞武装称沙特主导联军空袭也门多地 48小时内已致16死58伤",
           "summary": "【胡塞武装称沙特主导联军空袭也门多地 48小时内已致16死58伤】财联社12月5日电，也门胡塞武装卫生部门当地时间12月4日晚发表声明说，过去48小时内，沙特主导的多国联军在也门萨达省、萨那省、塔伊兹省和荷台达省等地发动的空袭已造成...",
@@ -147,42 +183,6 @@
           "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
           "time": "11/29",
           "fetchedAt": "2026-12-01T01:51:17.923Z"
-        },
-        {
-          "title": "失去伊朗石油供應，中國小型煉油廠如何應對？",
-          "summary": "美國對伊朗實施海上封鎖，迫使長期依賴廉價伊朗石油的中國獨立煉油廠轉向伊拉克等產油國，面臨成本上升和經營虧損的壓力。即使封鎖解除，伊朗能否重新贏得這些中國買家，仍取決於油價及美國的制裁政...",
-          "source": "BBC 中文",
-          "url": "https://www.bbc.com/zhongwen/articles/c3qj5y7lwrn9o/trad?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/832e/live/a99e84b0-e789-11f1-a094-5fdc692f3e33.png",
-          "time": "11/27",
-          "fetchedAt": "2026-11-30T08:03:33.503Z"
-        },
-        {
-          "title": "利库德集团否认内塔尼亚胡向埃森科特提议轮流执政",
-          "summary": "【利库德集团否认内塔尼亚胡向埃森科特提议轮流执政】财联社11月30日电，以色列看守政府总理内塔尼亚胡领导的利库德集团当地时间11月29日晚发表声明，否认内塔尼亚胡当天向获总统授权组阁的正直党领导人埃森科特提议两人每年轮流担任总理。",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2547552",
-          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
-          "time": "11/30 03:43",
-          "fetchedAt": "2026-11-29T19:43:06.000Z"
-        },
-        {
-          "title": "因机上有未建交国家机组人员 一架飞往以色列的客机被迫返航",
-          "summary": "【因机上有未建交国家机组人员 一架飞往以色列的客机被迫返航】财联社11月30日电，当地时间11月29日晚，一架从阿塞拜疆起飞前往以色列本-古里安国际机场的客机被迫折返，原因是机上有一名突尼斯籍的机组人员。以色列交通部当晚收到消息，得...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2547551",
-          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
-          "time": "11/30 03:24",
-          "fetchedAt": "2026-11-29T19:24:00.000Z"
-        },
-        {
-          "title": "胡塞武装称对沙特多地目标实施打击",
-          "summary": "【胡塞武装称对沙特多地目标实施打击】财联社11月29日电，当地时间28日晚间，也门胡塞武装发表声明称，在过去48小时内针对沙特实施了5次军事行动，分别针对沙特首都利雅得的哈立德国王国际机场；艾卜哈和海米斯穆谢特两地的雷达设施；吉赞的...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2547309",
-          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
-          "time": "11/29 03:54",
-          "fetchedAt": "2026-11-28T19:54:16.000Z"
         }
       ]
     },
@@ -192,13 +192,13 @@
       "description": "人工智能、模型、智能硬件与 AI 产品动态。",
       "items": [
         {
-          "title": "在 Gemini API 中引入对话中指令",
+          "title": "AI方向有一条新动态，适合继续跟进原文细节。",
           "summary": "在对话中更新系统指令和工具，同时保留提示缓存。",
           "source": "Google AI",
           "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
           "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "下载：空气呼吸卫星和人工智能对制药业的接管",
@@ -207,7 +207,7 @@
           "url": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
           "image": "https://wp.technologyreview.com/wp-content/uploads/2026/04/FD3C0ADB-581A-4E96-8A81-E339F9F312B5.jpg?w=840",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "全球最富有的投资者将人工智能置于其未来风险最高押注的中心",
@@ -216,16 +216,16 @@
           "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
           "image": "https://the-decoder.com/wp-content/uploads/2026/12/wireframe_robot_dollar.png",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "我们于 2026 年 11 月公布的最新 AI 新闻",
+          "title": "AI方向有一条新动态，适合继续跟进原文细节。",
           "summary": "以下是 Google 自 2026 年 11 月起最新的 AI 更新",
           "source": "Google AI",
           "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
           "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "人工智能如何从内部劫持制药行业",
@@ -234,16 +234,16 @@
           "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
           "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ai-pills4a.jpg?resize=1200,600",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "Black Forest Labs 推出 FLUX 3.1 图像，可进行三秒 1 兆像素编辑，起价 0.015 美元",
+          "title": "AI方向有一条新动态，适合继续跟进原文细节。",
           "summary": "Black Forest Labs 表示，FLUX 3.1 Image 可以在三秒内生成或编辑 1 兆像素的图像，并在 15 秒内处理高达 16 兆像素的图像。它的两种模式起价为每 1...",
           "source": "The Decoder",
           "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
           "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1200&q=80",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         }
       ]
     },
@@ -253,13 +253,13 @@
       "description": "国际局势、社会议题与全球公共事件。",
       "items": [
         {
-          "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
-          "summary": "案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。",
+          "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
+          "summary": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
           "source": "BBC 中文",
-          "url": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4220/live/1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg",
-          "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4f3/live/f3595d20-ef9d-11f1-bd44-1d5d7cc6a8c1.jpg",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "戳破黄仁勋冷静伪装的那个问题",
@@ -268,16 +268,16 @@
           "url": "https://cn.nytimes.com/opinion/20261204/jensen-huang-nvidia-testimony-hearing/?utm_source=RSS",
           "image": "https://static01.nyt.com/images/2026/12/06/multimedia/03witt1/06huangPrint-klbw-articleLarge.jpg",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴",
-          "summary": "黃之鋒上月因「勾結外國勢力危害國家安全」罪被判囚10年，現已就刑期提出上訴。",
+          "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
+          "summary": "案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。",
           "source": "BBC 中文",
-          "url": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/406d/live/55a619e0-efa4-11f1-b120-bf9a001014d4.jpg",
+          "url": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4220/live/1d3b1260-efac-11f1-aa9a-f58a9fcfd257.jpg",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "英伟达间谍丑闻的真正警示",
@@ -286,16 +286,16 @@
           "url": "https://cn.nytimes.com/opinion/20261204/nvidia-spy-scandal-china/?utm_source=RSS",
           "image": "https://static01.nyt.com/images/2026/12/03/opinion/03joske/03joske-articleLarge.jpg",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "中國提新規 擬限制人類與機器人建立情感關係",
-          "summary": "擬議中的新規旨在防止人們愛上機器人，並限制「過度情感陪伴」。",
+          "title": "黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴",
+          "summary": "黃之鋒上月因「勾結外國勢力危害國家安全」罪被判囚10年，現已就刑期提出上訴。",
           "source": "BBC 中文",
-          "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg",
+          "url": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/406d/live/55a619e0-efa4-11f1-b120-bf9a001014d4.jpg",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "黄仁勋不再穿皮夹克了，为什么？",
@@ -304,7 +304,7 @@
           "url": "https://cn.nytimes.com/style/20261204/jensen-huang-congress-jackets/?utm_source=RSS",
           "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03HUANG-STYLE-01-fvkg/03HUANG-STYLE-01-fvkg-articleLarge.jpg",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         }
       ]
     },
@@ -320,34 +320,34 @@
           "url": "https://www.ftchinese.com/story/c81744bc-15fc-43de-bed9-9b822589c650",
           "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "比特币面临与时间的赛跑，为量子威胁做好准备",
           "summary": "比特币面临的挑战不仅仅是破解量子问题，而是让去中心化社区就解决方案达成一致并将其付诸行动。",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108562931-1796247257172-gettyimages-2214186487-robot_coin1.jpeg?v=1796247316&w=1920&h=1080",
+          "image": "https://image.cnbcfm.com/api/v1/image/108564988-1796418451765-108564988-1796417418140-gettyimages-2271847660-boivin-notitle260421_npLlz.jpeg?v=1796418478&w=1920&h=1080",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "中俄美元首峰会的16个看点",
           "summary": "叶胜舟：三巨头峰会实质成果不多，影响力客观存在，见面总比不见好，坦诚总比虚伪好，沟通总比对抗好。人与人、国与国之间的善意需要相互表达，相互认可，形成良性循环。",
           "source": "FT 中文网",
           "url": "https://www.ftchinese.com/story/f85df3d3-39d1-4b36-8d54-e225247fa99b",
-          "image": "https://d1sh1cgb4xvhl.cloudfront.net/unsafe/1200x630/picture/2026/12/e2a398a0-9442-46e9-b28d-fd79c3c7d78d.jpg",
+          "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "特朗普前顾问约翰博尔顿因保留国防信息被判处六个月监禁",
-          "summary": "检察官寻求对曾担任美国驻联合国大使的前特朗普白宫顾问约翰·博尔顿判处五年监禁。",
+          "title": "委员会表示，黄仁勋将在 12 月 10 日闭门众议院情报听证会上作证",
+          "summary": "Nvidia 首席执行官黄仁勋因与一名涉嫌中国间谍的丑闻而卷入丑闻，这名间谍是 Nvidia 客户 Megaspeed 的高管。",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108564541-1796391899999-gettyimages-2308240543-_s014492_3s7nezyz.jpeg?v=1796391922&w=1920&h=1080",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108563546-17963105322026-12-03t150642z_974977801_rc2e0pah02iy_rtrmadp_0_nvidia-ceo-congress.jpeg?v=1796423713&w=1920&h=1080",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "在英国生活多年，就能自动读懂英国公民社会吗？",
@@ -356,16 +356,16 @@
           "url": "https://www.ftchinese.com/story/6e77fcc6-236a-42ef-b108-c4e70f1382f6",
           "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "密码学如何保护最重要的东西：可视化",
-          "summary": "在先进的人工智能模型带来的日益严重的安全担忧中，密码学和量子安全的解释者。",
+          "title": "OpenAI 告诉员工，它必须“承受上市公司的压力”",
+          "summary": "布罗克曼的备忘录发布之际，OpenAI 正在为预计将于明年进行的大规模 IPO 做准备。",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108564766-1796404164716-image.png?v=1796404211&w=1920&h=1080",
+          "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108303095-17780855902026-05-06t163753z_1896314310_rc2s3lasm42k_rtrmadp_0_musk-openai-court.jpeg?v=1783714584&w=1920&h=1080",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         }
       ]
     },
@@ -375,22 +375,22 @@
       "description": "消费电子、互联网产品、平台生态与新硬件。",
       "items": [
         {
-          "title": "特朗普对黄仁勋态度反复无常——真的是这样吗？",
-          "summary": "唐纳德·特朗普总统暂时支持陷入困境的英伟达首席执行官黄仁勋。周五早上，在黄在参议院银行委员会进行了为期两天的质询后，特朗普告诉记者，他在听证会结束后认为“当然没有任何犯罪行为”。就在一...",
+          "title": "张伯伦正在向自己授予您的数据的永久许可，并可能用它来训练人工智能",
+          "summary": "张伯伦集团（Chamberlain Group）是美国绝大多数车库门开启器的公司，旗下拥有 LiftMaster、MyQ 和 Chamberlain 品牌，该公司似乎赋予自己进入你的家...",
           "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "Commodore（是的，就是那个）刚刚推出了一款老式翻盖手机和蜂窝服务计划",
-          "summary": "这家公司是有史以来一些最具标志性但又古老的个人电脑的幕后黑手。",
+          "title": "YouTube 将切断人工智能音乐的订阅收入",
+          "summary": "YouTube 并未禁止人工智能音乐，但它正在沿着这条道路迈出一步。",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
-          "image": "https://www.engadget.com/img/gallery/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/l-intro-1796408917.jpg",
+          "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+          "image": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "App Store 大奖获奖者公布",
@@ -399,16 +399,16 @@
           "url": "https://developer.apple.com/news/?id=asa-winners-2026",
           "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/12C1C090-6D69-46B5-A5EF-F29A172FDB99/1024.png",
           "time": "12/03",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "机器人士兵初创公司因联合创始人被解雇、工资发放失误而陷入崩溃",
-          "summary": "联合创始人的诉讼指控基金会首席执行官是“连环欺诈者”。",
+          "title": "加利福尼亚州致厌倦聊天机器人的客户：从 2027 年开始，您可以要求人工代理",
+          "summary": "大公司必须在 15 分钟内提供真人服务或安排电话。",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "九月新增网络平台",
@@ -417,16 +417,16 @@
           "url": "https://web.dev/blog/web-platform-09-2026?hl=en",
           "image": "https://web.dev/static/blog/web-platform-09-2026/hero.png",
           "time": "10/02",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "发货意向：JPEG XL",
+          "title": "科技方向有一条新动态，适合继续跟进原文细节。",
           "summary": "新的图像格式出现在浏览器中的情况并不常见。在 2000 年代初期，我们有 JPEG、GIF 和 PNG。 2010 年代为我们带来了 WebP，这只是 JPEG 的一个小小的进步。但 ...",
           "source": "Mozilla Hacks",
           "url": "https://hacks.mozilla.org/2026/08/intent-to-ship-jpeg-xl/",
           "image": "https://hacks.mozilla.org/wp-content/uploads/2026/08/progressive-stages.avif",
           "time": "08/24",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         }
       ]
     },
@@ -442,16 +442,16 @@
           "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "福特的德国制造电动汽车已经死了。但更好的东西会取代它们",
-          "summary": "据报道，福特计划于 2028 年在欧洲推出一款新型多能源 Bronco 品牌 SUV。",
+          "title": "道奇时隔 15 年重返 NASCAR。认识新款 Charger SRT 赛车",
+          "summary": "道奇将于 2027 年携新款 Charger SRT 赛车重返 NASCAR 杯系列赛，驾驶 Kaulig Racing 赛车。",
           "source": "Motor1",
-          "url": "https://www.motor1.com/news/817853/ford-explorer-ev-capri-replacement/",
-          "image": "https://cdn.motor1.com/images/mgl/vxnO7A/s3/ford-explorer-ev-long-range-2024-im-test.jpg",
+          "url": "https://www.motor1.com/news/817869/2027-dodge-nascar-cup-car-revealed/",
+          "image": "https://cdn.motor1.com/images/mgl/W8b2Ro/s3/2027-dodge-charger-nascar-cup-car.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "福特能否实现免提驾驶的民主化？",
@@ -460,16 +460,16 @@
           "url": "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/Ford-Fathom-Camo.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/03",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "雷诺 Twingo：2026 年最佳汽车设计",
-          "summary": "雷诺 Twingo 证明了出色的汽车设计不一定需要超级跑车的价格标签。",
+          "title": "丰田的婴儿陆地巡洋舰获得了更大的扭矩",
+          "summary": "FJ 的扭矩越来越大，但丰田仍然没有计划将其引入美国或欧洲。",
           "source": "Motor1",
-          "url": "https://www.motor1.com/news/817855/best-car-design-2026-renault-twingo/",
-          "image": "https://cdn.motor1.com/images/mgl/G3bpNV/s3/renault-twingo-best-car-design-2026.jpg",
-          "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "url": "https://www.motor1.com/news/817799/toyota-land-cruiser-fj-diesel/",
+          "image": "https://cdn.motor1.com/images/mgl/W8b22N/s3/2026-toyota-land-cruiser-fj.jpg",
+          "time": "12/04",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "梅赛德斯-奔驰与 Meta 合作，更好地将智能眼镜与您的汽车集成",
@@ -478,16 +478,16 @@
           "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/merc.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/01",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "十一月的赢家和输家：本田销量增长，而马自达却陷入困境",
-          "summary": "本田的混合动力产品线继续增长，而斯巴鲁的森林人正在争夺该品牌的销售桂冠。",
+          "title": "福特的德国制造电动汽车已经死了。但更好的东西会取代它们",
+          "summary": "据报道，福特计划于 2028 年在欧洲推出一款新型多能源 Bronco 品牌 SUV。",
           "source": "Motor1",
-          "url": "https://www.motor1.com/news/817834/november-2026-sales-results-winners-losers/",
-          "image": "https://cdn.motor1.com/images/mgl/0ep4V2/s3/2026-honda-cr-v-trailsport-hybrid.jpg",
-          "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "url": "https://www.motor1.com/news/817853/ford-explorer-ev-capri-replacement/",
+          "image": "https://cdn.motor1.com/images/mgl/vxnO7A/s3/ford-explorer-ev-long-range-2024-im-test.jpg",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         }
       ]
     },
@@ -497,58 +497,58 @@
       "description": "主机、PC、移动游戏、产业新闻与玩家文化。",
       "items": [
         {
-          "title": "丹尼斯·维伦纽瓦祈祷《沙丘日》将成为《沙丘：第三部》上映日期被《复仇者联盟：世界末日》毁掉的“电影庆典”",
-          "summary": "导演丹尼斯·维伦纽瓦已与《沙丘：第三部分》达成和解，并与漫威的《复仇者联盟：世界末日》共享上映日期，并表示他至少希望“周末将是电影的庆典”。",
+          "title": "5 级 Boss 承诺随着时间的推移放松雷顿教授和 Steam 流媒体新世界的限制",
+          "summary": "Level 5 因对《雷顿教授》和《Steam 新世界》实施严格的剧透准则而受到批评。现在，该公司的老板已经做出了回应。",
           "source": "IGN",
-          "url": "https://www.ign.com/articles/denis-villeneuve-prays-dunesday-will-be-a-celebration-of-cinema-after-dune-part-3s-release-date-was-crashed-by-avengers-doomsday",
-          "image": "https://assets-prd.ignimgs.com/2026/12/04/dune-part-3-1796409612338.png",
+          "url": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
+          "image": "https://assets-prd.ignimgs.com/2026/12/05/professorlaytonandthenewworldofsteam-gben-02-1796429714612.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "漫威金刚狼的新永久死亡模式是一个特别残酷的笑话",
-          "summary": "漫威金刚狼的新更新已经发布，它为 Insomniac 对不那么快乐的变种人的看法带来了相当大的变化。总的来说，玩家可以期待一套新套装、梦魇试炼、战斗更新、生活质量改进，以及讽刺的是，对...",
+          "title": "在 GTA 6 中，最危险的犯罪是发短信和开车",
+          "summary": "刚开始玩《侠盗猎车手 6》时，有几次我在开车时拿出手机，这让我产生了轻微的惊吓。玩过这款游戏的人都知道，调出杰森或露西亚的手机屏幕会让你进入第一人称模式，这最初给人的感觉是一种令人迷失...",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/marvel-wolverine-new-permadeath-mode-is-a-particularly-cruel-joke/",
-          "image": "https://www.gamespot.com/wp-content/uploads/2026/06/Wolverine_2b5e53.jpg?w=300",
+          "url": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
+          "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_Duval_04.jpg?w=300",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "《魔兽世界：永远》发布海盗袭击预告片——先睹为快",
-          "summary": "《魔兽世界：永恒》的突袭要到 12 月 9 日才开放，但暴雪已经预告了将在游戏中添加的第一个发布后突袭，而且似乎都是关于海盗的。看看第一眼。",
+          "title": "Brian 的配音演员为 GTA 6 录制了 15,000 行对话",
+          "summary": "艾美奖获奖演员史蒂芬·鲁特（Stephen Root）现在因在 GTA 6 中为布莱恩·海德（Brian Heder）配音而闻名，他表示，他为 Rockstar 破纪录的游戏录制了令人...",
           "source": "IGN",
-          "url": "https://www.ign.com/articles/wow-forever-gets-pirate-raid-teaser-check-out-a-first-look",
-          "image": "https://assets-prd.ignimgs.com/2026/12/04/wow-forever-1796403363748.png",
+          "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+          "image": "https://assets-prd.ignimgs.com/2026/12/05/stephen-root-brian-gta-6-voice-actor-1796429022223.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "GTA 6 的音乐将成为游戏颁奖典礼的焦点",
-          "summary": "今年最大的游戏《侠盗猎车手 6》正式角逐游戏奖。展会上将举行一场特别的现场音乐表演，但目前尚不清楚演出阵容中有哪些人。 https://twitter.com/thegameaward...",
+          "title": "这是我们所知道的今年游戏颁奖典礼上的所有内容（到目前为止）",
+          "summary": "节日期间，由杰夫·基斯利 (Geoff Keighley) 主持的游戏大奖 (The Game Awards) 是一年一度的颁奖典礼/预告片盛典。 2026 年版 TGA 将于 12 ...",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
-          "image": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-launch-screens-28.jpg?w=300",
-          "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "url": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
+          "image": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher.jpg?w=300",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "漫威金刚狼更新增加了更多战斗选项、新套装、噩梦试炼等",
-          "summary": "漫威的金刚狼刚刚获得了免费的新更新，展示了一套新套装、永久死亡模式，甚至还有“扩展战斗”选项。",
+          "title": "《蜘蛛侠：超越蜘蛛侠宇宙》预告片暗示全新一天的片尾场景一直指向迈尔斯·莫拉莱斯",
+          "summary": "《蜘蛛侠：超越蜘蛛侠宇宙》的新预告片表明，《蜘蛛侠：全新一天》的《蜘蛛侠追踪者》片尾彩蛋场景一直指向迈尔斯·莫拉莱斯，这引发了人们对迈尔斯可能最终加入漫威宇宙的猜测。",
           "source": "IGN",
-          "url": "https://www.ign.com/articles/marvels-wolverine-update-adds-expanded-combat-options-new-suit-nightmare-trials-and-more",
-          "image": "https://assets-prd.ignimgs.com/2026/08/13/wolverine-again-1786621307864.jpg",
+          "url": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
+          "image": "https://assets-prd.ignimgs.com/2026/12/04/screenshot-2026-12-04-230045-1796425299244.png",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "游戏线人退伍军人对 GameStop 拍卖 Vault 的尝试做出回应",
-          "summary": "GameStop 于 12 月 2 日宣布计划在 eBay 上拍卖 Game Informer Vault 的物品，但立即遭到强烈反对。此后，几名现任和前任 Game Informer...",
+          "title": "广受好评的桌面合作卡牌游戏《阿卡姆恐怖》即将数字化",
+          "summary": "自 2016 年发布以来，《阿卡姆恐怖：卡牌游戏》为世界各地的桌游之夜带来了诡异的恐怖。今天，在 PAX Unplugged 的​​ Fantasy Flight 座谈会上，Tree ...",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/game-informer-veterans-respond-to-gamestops-attempt-to-auction-off-vault/",
-          "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Game-Inofrmer-Vault.png?w=300",
-          "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "url": "https://www.gamespot.com/articles/acclaimed-tabletop-co-op-card-game-arkham-horror-is-going-digital/",
+          "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Arkham-Horror-TCG-DE_Core-Set-Box-Art.png?w=300",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         }
       ]
     },
@@ -564,16 +564,16 @@
           "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
           "image": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png",
           "time": "12/03",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "存储库代码覆盖率视图现已推出公共预览版",
-          "summary": "GitHub 代码质量现在在公共预览版中为每个存储库提供了代码覆盖率视图。代码覆盖率衡量测试执行的报告源代码行的百分比。在您的存储库中……存储库代码覆盖率视图现已公开预览一文首先出现在...",
+          "title": "账单联系人电子邮件验证现已可用",
+          "summary": "帐单电子邮件验证现在可作为组织和企业帐户的附加防护。它有助于确认对帐单联系人电子邮件地址的访问权限，并为管理员提供可见性……“帐单联系人电子邮件验证现已可用”一文首先出现在 GitHu...",
           "source": "GitHub Blog",
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
-          "image": "https://blog.github.com/media/changelog/repository-code-coverage-view-is-now-in-public-preview/image-1.png",
+          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+          "image": "https://blog.github.com/changelog-social/improvements.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "量子飞跃项目：Cloudflare 将在 2027 年完全进入后量子时代",
@@ -582,25 +582,25 @@
           "url": "https://blog.cloudflare.com/project-quantum-leap/",
           "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png",
           "time": "12/03",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "由法学硕士用汇编语言编写的 C64 3D 第一人称游戏",
+          "title": "Pipedream 网络安全事件",
           "summary": "开发方向有一条新动态，适合继续跟进原文细节。",
           "source": "Hacker News",
-          "url": "https://github.com/needlestack/lest-c64",
-          "image": "https://opengraph.githubassets.com/b36bc7045e3eb7f0ac942808a26b3fded5ed27975cc266f452c28e508fc55e5e/needlestack/lest-c64",
+          "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+          "image": "https://status.perplexity.com/og-image.png",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "Android 17 QPR2 在 AOSP 中上线",
-          "summary": "对平台代码的透明访问使开发人员、设备制造商和更广泛的 Android 社​​区能够检查操作系统的工作原理、充满信心地调试边缘情况，并在开放的生态系统中构建创新体验。",
+          "title": "Android 18 首个测试版",
+          "summary": "今天，我们发布了 Android 18 的第一个测试版，继续致力于构建一个优先考虑隐私、安全和精致性能的平台。此版本开启了我们每两周一次的 Android 18 Beta 发布周期，与...",
           "source": "Android Developers",
-          "url": "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp",
-          "image": "https://developer.android.com/static/blog/assets/Strapi_Hero_White_e4dbee04d8_j_D3_SM_0baf8c8115_2gX2Cu.webp",
-          "time": "12/03",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+          "image": "https://developer.android.com/static/blog/assets/ABL_178_The_First_Beta_of_Android_18_DESIGN_Header_and_metadata_6c20f654c2_Z2aoDQH.webp",
+          "time": "12/04",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "Swift 的新增功能：2026 年 11 月版",
@@ -609,7 +609,7 @@
           "url": "https://www.swift.org/blog/whats-new-in-swift-november-2026/",
           "image": "https://www.swift.org/apple-touch-icon-180x180.png",
           "time": "11/11",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         }
       ]
     },
@@ -623,18 +623,18 @@
           "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、...",
           "source": "少数派",
           "url": "https://sspai.com/post/120038",
-          "image": "https://rssfile.sspai.com/2026/12/4/article/5d5484e8-1831-bd64-5989-0514cf922b09.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+          "image": "https://rssfile.sspai.com/2026/12/4/article/5d5484e8-1831-bd64-5989-0514cf922b09.png?imageMogr2/auto-orient/ignore-error/1",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "新款 AirPods Max（红色）已立减 100 美元",
-          "summary": "这款带有红色调的新颜色本周刚刚推出，并且在假期前已经出现了大幅折扣。",
+          "title": "我是一名交易作家，这些是我本周的十大科技交易",
+          "summary": "M5 MacBook Air、MacBook Neo、新款 AirPods Max 2（红色）等产品价格优惠。",
           "source": "Lifehacker",
-          "url": "https://lifehacker.com/tech/airpods-max-2-red-edition-sale-december-2026?utm_medium=RSS",
-          "image": "https://lifehacker.com/imagery/articles/01M917VJRFSXY0RXNTXGBA71GH/hero-image.png",
+          "url": "https://lifehacker.com/tech/best-tech-deals-this-week?utm_medium=RSS",
+          "image": "https://lifehacker.com/imagery/articles/01JVZABKMFK8VHA1KJ8C41P3B1/hero-image.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
@@ -643,16 +643,16 @@
           "url": "https://sspai.com/post/119145",
           "image": "https://rssfile.sspai.com/2026/12/02/ebd1a6bdc252fc83751ec41ce85f28fb.png?imageMogr2/auto-orient/ignore-error/1",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "这款适合派对的 JBL Boombox 扬声器现立减 150 美元",
-          "summary": "购买 JBL Boombox 4 可节省 27%，这是一款功能强大的防水蓝牙扬声器，电池续航时间长达 34 小时，并且可更换电池。",
+          "title": "更改这 10 个控制器设置以提升您的 GTA 6 游戏体验",
+          "summary": "有很多工具可以让 Grand Theft Auto VI 中的控制更容易满足您的喜好。",
           "source": "Lifehacker",
-          "url": "https://lifehacker.com/tech/jbl-boombox-4-speaker-sale-december-2026?utm_medium=RSS",
-          "image": "https://lifehacker.com/imagery/articles/01M915JTNWQH72TQ3NH3HAGRES/hero-image.jpg",
+          "url": "https://lifehacker.com/entertainment/best-controller-settings-to-change-in-gta-6?utm_medium=RSS",
+          "image": "https://lifehacker.com/imagery/articles/01M91EGSFT9ZM4PZJW8C6PGCC2/hero-image.png",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
@@ -661,16 +661,16 @@
           "url": "https://sspai.com/post/119956",
           "image": "https://rssfile.sspai.com/2026/12/4/article/526b0559-2860-6387-0bcd-8212ff053352.png?imageMogr2/auto-orient/ignore-error/1",
           "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "这款 Ecovacs 扫地机器人和拖把现在立减 750 美元",
-          "summary": "这款 Ecovacs 扫地机器人和拖把搭配无袋底座和滚筒拖把，可享受 50% 的折扣。",
+          "title": "如何在“爸爸模式”下玩 GTA 6（这样您的孩子就看不到任何 M 级内容）",
+          "summary": "如果您知道该去哪里、该做什么，罪恶都市会变得令人惊讶的健康。",
           "source": "Lifehacker",
-          "url": "https://lifehacker.com/tech/ecovacs-deebot-x12-omnicyclone-robot-vacuum-deal-december-2026?utm_medium=RSS",
-          "image": "https://lifehacker.com/imagery/articles/01M911GA0TE862H6W5P7SMACAN/hero-image.jpg",
+          "url": "https://lifehacker.com/entertainment/how-to-play-gta-6-in-parent-mode?utm_medium=RSS",
+          "image": "https://lifehacker.com/imagery/articles/01M8QF9W5A5T6183EXE1P8JF5W/hero-image.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         }
       ]
     },
@@ -680,6 +680,51 @@
       "description": "动画、漫画、声优、二次元文化和新番动态。",
       "items": [
         {
+          "title": "译：HIDIVE to Stream Wit Studio's Original TV 动画 LONA, The Dangers in My Heart Season 3 动画 in Spring 2027",
+          "summary": "动漫方向有一条新动态，适合继续跟进原文细节。",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-05/hidive-to-stream-wit-studio-original-tv-anime-lona-the-dangers-in-my-heart-season-3-anime-in-spring-/.244483",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gEG/cms/news.10/244483/lona-jpn-teaserart-2000x3000.jpg",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
+        },
+        {
+          "title": "明星名侦探光之美少女 Cure Mystique 加入《街头霸王 6》合影",
+          "summary": "轮到治愈答案了。现在是她的伴侣的时候了",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/interest/2026-12-04/star-detective-precure-cure-mystique-joins-street-fighter-6-posing/.244475",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g7E/youtube/BFgw9QV2GSE.jpg",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
+        },
+        {
+          "title": "水浒传：动漫 – 第 8-9 集",
+          "summary": "我的 2026 年宾果卡上当然没有“Riliu 与黑田贵也（Takaya Kuroda）又名桐生一马先生本人配音的奇幻另类小狗克鲁格（Doggie Kruger）成为朋友”。",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episodes-8-9/.244458",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHF/cms/episode-review.5/244458/suikoden89.png.jpg",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
+        },
+        {
+          "title": "《街头霸王：决斗智能手机角色扮演游戏》全球服务将于 3 月 1 日结束",
+          "summary": "游戏于 2020 年 11 月推出",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gA0/cms/news.10/244344/hycltudasaa0ueu.jpg",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
+        },
+        {
+          "title": "田山绿的韩国流行音乐主题漫画 Girl Crush 恢复连载",
+          "summary": "系列进入不规则的时间表，每两章后休息一次",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/news/2026-12-04/midori-tayama-k-pop-themed-manga-girl-crush-resumes-serialization/.244301",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gY8/cms/news.10/244301/81xnb-scmcl.sl1500.jpg",
+          "time": "12/05",
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
+        },
+        {
           "title": "《全知读者》荣获 2026 年世界网络漫画大奖大奖",
           "summary": "其他获奖者包括：《男人的男人》、《浪漫公式》、《神血救世主》、《由美的细胞》",
           "source": "Anime News Network",
@@ -687,51 +732,6 @@
           "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315g81/encyc/A32905-1863106313.1720336141.jpg",
           "time": "12/05",
           "fetchedAt": "2026-12-04T20:43:28.464Z"
-        },
-        {
-          "title": "新真人版《花君》系列由石川真博主演",
-          "summary": "石川饰演北花田武",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gJ1/cms/news.10/244347/manahiro-ishikawa.jpg",
-          "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
-        },
-        {
-          "title": "Mashle：魔法与肌肉第 1-9 卷漫画评论",
-          "summary": "马修·伯恩德德绝对没有魔法能力，但他确实有别的东西：肌肉。肌肉和对奶油泡芙的热爱足以在日益充满敌意的世界中生存吗？",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/review/mashle/magic-and-muscles/volumes-1-9/.244081",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIG/cms/review.2/244081/mashle1-cover.png.jpg",
-          "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
-        },
-        {
-          "title": "奥考上爱的咆哮：深渊中的明星漫画时隔近两年重新开始",
-          "summary": "奥考上漫画于 2025 年中断，专注于儿子的大学考试和她受伤的手的康复",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGB/cms/news.10/244358/roar.jpg",
-          "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
-        },
-        {
-          "title": "本周游戏 - 产生问题",
-          "summary": "生成式人工智能可能会毁掉每个人的一切，但至少我们知道为什么美国卡比如此愤怒。",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-04/generating-problems/.244351",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gII/cms/this-week-in-games/244351/satsuki-thumbnail.png.jpg",
-          "time": "12/04",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
-        },
-        {
-          "title": "译：Akane-banashi Season 2 动画 Debuts on Netflix Worldwide on January 10",
-          "summary": "该剧还将在 ADN、aniverse、Ani-One YouTube、Catchplay 和其他服务上直播",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-04/akane-banashi-season-2-anime-debuts-on-netflix-worldwide-on-january-10/.244455",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gFD/cms/news.10/243178/ab2-kv-english-r-sm.jpg",
-          "time": "12/04",
-          "fetchedAt": "2026-12-04T07:50:32.508Z"
         }
       ]
     },
@@ -775,22 +775,22 @@
       "description": "摄影技巧、人物、人像、风景、器材和后期灵感。",
       "items": [
         {
-          "title": "需求减少和产量下降是相机行业的痛点",
+          "title": "译：Dampened Demand and Decreased Production Are Sore Spots for the 相机 Industry",
           "summary": "当 PetaPixel 在 CIPA 早期报告中分享数码相机销量下滑的数字时，讨论主要集中在数码相机出货量的下滑上。随着十月数据的公布，还有另一个需要考虑的重大问题：生产。 [ 阅读更...",
           "source": "PetaPixel",
           "url": "https://petapixel.com/2026/12/04/dampened-demand-and-decreased-production-are-sore-spots-for-the-camera-industry/",
           "image": "https://petapixel.com/assets/uploads/2026/12/camera-produciton-factory-fujifilm.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "塔尔萨获得美国第一个 FAA 认可的全市无人机安全系统",
-          "summary": "俄克拉荷马州塔尔萨现在拥有一个全市范围的系统，可以跟踪在其上空飞行的物体，从飞机、直升机到无人机。这是第一个系统...塔尔萨获得美国第一个 FAA 认可的全市无人机安全系统后首先出现在...",
+          "title": "六台望远镜在不同光线下拍摄雪茄星系：M82",
+          "summary": "梅西耶 82 (M82) 位于大熊座，距离地球约 1200 万光年，也就是众所周知的雪茄星系。它细长的形状使... 六台望远镜拍摄雪茄星系：不同光线下的 M82 首次出现在 DIY 摄...",
           "source": "DIY Photography",
-          "url": "https://www.diyphotography.net/tulsa-gets-the-first-faa-accepted-citywide-drone-safety-system-in-the-us/",
-          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/tulsa-drone-safety-300x169.jpg",
+          "url": "https://www.diyphotography.net/six-telescopes-photograph-the-cigar-galaxy-m82-in-different-lights/",
+          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/m82-cover-300x169.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "适用于 35 毫米相机的电影胶片：深入了解 Candido Collective",
@@ -799,16 +799,16 @@
           "url": "https://petapixel.com/2026/12/04/cinema-film-for-your-35mm-camera-a-deep-dive-into-the-candido-collective/",
           "image": "https://petapixel.com/assets/uploads/2026/12/The-Candido-Collective-Film-Makes-Kodak-Vision3-Affordable-and-Accessible.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "徕卡 Q3 43 推出黑白相机，适合黑白街头摄影和 8K 视频",
-          "summary": "Leica Q3 43 Monochrom，Q3 43 的纯黑白版本。它面向以黑白方式思考的街头、旅行和纪录片拍摄者。徕卡 Q3 43 为黑白街头摄影和 8K 视频推出单色后，首先出现...",
+          "title": "塔尔萨获得美国第一个 FAA 认可的全市无人机安全系统",
+          "summary": "俄克拉荷马州塔尔萨现在拥有一个全市范围的系统，可以跟踪在其上空飞行的物体，从飞机、直升机到无人机。这是第一个系统...塔尔萨获得美国第一个 FAA 认可的全市无人机安全系统后首先出现在...",
           "source": "DIY Photography",
-          "url": "https://www.diyphotography.net/leica-q3-43-goes-monochrome/",
-          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/leica-q3-43-300x191.jpg",
+          "url": "https://www.diyphotography.net/tulsa-gets-the-first-faa-accepted-citywide-drone-safety-system-in-the-us/",
+          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/tulsa-drone-safety-300x169.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
           "title": "佳能和索尼制造了许多 Lensrentals 2026 年最受欢迎的相机和镜头",
@@ -817,16 +817,16 @@
           "url": "https://petapixel.com/2026/12/04/canon-and-sony-made-many-of-lensrentals-most-popular-cameras-and-lenses-of-2026/",
           "image": "https://petapixel.com/assets/uploads/2026/12/lensrentals-2026-top-gear-featured.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         },
         {
-          "title": "TECNO 的新相机概念可能会改变手机全景照片的工作方式",
-          "summary": "TECNO 正在探索一种单摄像头系统，可通过 AI 驱动的重新取景和 200MP 传感器概念一次性捕捉 360 度全景照片。 TECNO 的新相机概念可能会改变手机全景照片的工作方式一...",
+          "title": "徕卡 Q3 43 推出黑白相机，适合黑白街头摄影和 8K 视频",
+          "summary": "Leica Q3 43 Monochrom，Q3 43 的纯黑白版本。它面向以黑白方式思考的街头、旅行和纪录片拍摄者。徕卡 Q3 43 为黑白街头摄影和 8K 视频推出单色后，首先出现...",
           "source": "DIY Photography",
-          "url": "https://www.diyphotography.net/tecno-single-camera-panoramic-system/",
-          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/tecno-300x169.jpg",
+          "url": "https://www.diyphotography.net/leica-q3-43-goes-monochrome/",
+          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/leica-q3-43-300x191.jpg",
           "time": "12/05",
-          "fetchedAt": "2026-12-04T20:43:28.464Z"
+          "fetchedAt": "2026-12-05T07:34:30.557Z"
         }
       ]
     }
