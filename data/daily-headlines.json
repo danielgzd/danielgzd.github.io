@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-21",
-  "generatedAt": "2026-12-20T21:29:40.005Z",
+  "generatedAt": "2026-12-21T05:24:39.177Z",
   "retentionDays": 10,
   "categories": [
     {
@@ -8,6 +8,24 @@
       "label": "A股",
       "description": "A 股公司公告、盘面变化、政策与行业催化，优先来自财联社公开电报。",
       "items": [
+        {
+          "title": "零售概念午后活跃 南宁百货逼近涨停",
+          "summary": "【零售概念午后活跃 南宁百货逼近涨停】财联社12月21日电，零售概念午后活跃，南宁百货逼近涨停，国光连锁、上海九百、百大集团、国芳集团跟涨。消息面上，12月20日，商务部党组扩大会议在京召开。会议强调，要把实施扩大内需战略和就业优先...",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2567555",
+          "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+          "time": "12/21 13:15",
+          "fetchedAt": "2026-12-21T05:15:59.000Z"
+        },
+        {
+          "title": "皓元医药回应Anthropic使用旗下MCE试剂：正常采购业务 不蹭AI概念",
+          "summary": "【皓元医药回应Anthropic使用旗下MCE试剂：正常采购业务，不蹭AI概念】针对Anthropic研究论文出现使用公司旗下MCE所产试剂一事，皓元医药证券部工作人员对以投资者身份致电的财联社记者表示，希望投资者理性看待相关消息，...",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2567512",
+          "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
+          "time": "12/21 12:35",
+          "fetchedAt": "2026-12-21T04:35:21.000Z"
+        },
         {
           "title": "会稽山：董事兼总经理唐桂江辞职 易文新接任总经理",
           "summary": "【会稽山：董事兼总经理唐桂江辞职 易文新接任总经理】财联社12月20日电，会稽山(601579.SH)公告称，公司近日收到董事、总经理唐桂江的书面辞职报告，因个人原因申请辞去董事、总经理及董事会战略委员会委员职务，辞职后不再担任公司...",
@@ -43,24 +61,6 @@
           "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
           "time": "12/20 18:08",
           "fetchedAt": "2026-12-20T10:08:37.000Z"
-        },
-        {
-          "title": "中信证券：2027年港股有望较A股更受益于国内消费复苏",
-          "summary": "【中信证券：2027年港股有望较A股更受益于国内消费复苏】财联社12月20日电，中信证券研报指出，展望2027年，港股有望较A股更受益于国内消费复苏。从行业结构来看，港股可选消费板块占比更高，且国内主要互联网平台企业集中于港股上市，...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2567040",
-          "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/20 18:00",
-          "fetchedAt": "2026-12-20T10:00:03.000Z"
-        },
-        {
-          "title": "中国联通：2027年将强“算力” 推进重资产轻量化新运营",
-          "summary": "【中国联通：2027年将强“算力” 推进重资产轻量化新运营】财联社12月19日电，据中国联通消息，12月18日至19日，中国联通召开2027年工作会议，总结2026年工作，部署2027年任务。会议明确，2027年将继续锚定四大赛道，...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2566865",
-          "image": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/19 21:41",
-          "fetchedAt": "2026-12-19T13:41:12.000Z"
         }
       ]
     },
@@ -76,7 +76,16 @@
           "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
           "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
+        },
+        {
+          "title": "译：英伟达 customer Megaspeed could face further action in Singapore",
+          "summary": "译：英伟达 customer Megaspeed could face further action in Singapore, days after the U.S. blackli...",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108557352-1795441644995-gettyimages-2304467664-boivin-illustra261113_npoNv.jpeg?v=1795441697&w=1920&h=1080",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "美股方向有一条新动态，适合继续跟进原文细节。",
@@ -85,7 +94,7 @@
           "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
           "image": "https://image.cnbcfm.com/api/v1/image/108212554-1760549145375-gettyimages-1330558514-cc_getty_commbank189.jpeg?v=1797640947&w=1920&h=1080",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "美股方向有一条新动态，适合继续跟进原文细节。",
@@ -94,7 +103,16 @@
           "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
           "image": "https://image.cnbcfm.com/api/v1/image/108572495-1797450775968-gettyimages-2207125133-20250324nike3kl.jpeg?v=1797450972&w=1920&h=1080",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
+        },
+        {
+          "title": "吉姆·克莱默的投资指南：每个投资者都应该学习的两个教训",
+          "summary": "CNBC 的吉姆·克莱默 (Jim Cramer) 分享了他在华尔街工作数十年学到的两个教训。",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/107109969-NUP_198430_00200r.jpg?v=1694042675&w=1920&h=1080",
+          "time": "12/19",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "《复仇者联盟：世界末日》将首席执行官乔什·达马罗的“同一个迪士尼”战略作为重点",
@@ -104,24 +122,6 @@
           "image": "https://image.cnbcfm.com/api/v1/image/108574549-1797599548143-zMnisVnhSCtr7rVGXqGLqn.jpg?v=1797605796&w=1920&h=1080",
           "time": "12/19",
           "fetchedAt": "2026-12-20T21:29:40.005Z"
-        },
-        {
-          "title": "吉姆·克莱默的投资指南：每个投资者都应该学习的两个教训",
-          "summary": "CNBC 的吉姆·克莱默 (Jim Cramer) 分享了他在华尔街工作数十年学到的两个教训。",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/107109969-NUP_198430_00200r.jpg?v=1694042675&w=1920&h=1080",
-          "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
-        },
-        {
-          "title": "下周资本市场大事提醒：中国LPR、工业利润发布 美股节前迎通胀考验",
-          "summary": "【下周资本市场大事提醒：中国LPR、工业利润发布 美股节前迎通胀考验】 1、12月21日，1年、5年期贷款市场报价利率(LPR)将公布。11月1年期LPR为3.0%，5年期以上LPR为3.5%，两大报价均与前值保持一致，已连续18个...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2567084",
-          "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/20 21:53",
-          "fetchedAt": "2026-12-20T13:53:45.000Z"
         }
       ]
     },
@@ -131,13 +131,13 @@
       "description": "中东安全局势、外交进展、能源运输与市场影响，优先来自财联社公开电报。",
       "items": [
         {
-          "title": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
-          "summary": "【伊朗称一艘油轮在霍尔木兹海峡以东触雷起火】财联社12月21日电，伊朗军队海军当地时间21日凌晨表示，一艘油轮在关闭雷达系统的情况下，无视先前的警告，擅自进入了霍尔木兹海峡以东的限制区域，随后该油轮触雷起火。",
+          "title": "美媒说以新总理不会作出无法兑现的承诺",
+          "summary": "【美媒说以新总理不会作出无法兑现的承诺】财联社12月21日电，据美国阿克西奥斯新闻网站20日报道，以色列新任总理艾森科特计划于22日与美国总统特朗普在美佛罗里达州海湖庄园举行首次面对面会晤。报道援引一名以方高级官员的话说，艾森科特会...",
           "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2567136",
+          "url": "https://www.cls.cn/detail/2567549",
           "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/21 05:23",
-          "fetchedAt": "2026-12-20T21:23:15.000Z"
+          "time": "12/21 13:11",
+          "fetchedAt": "2026-12-21T05:11:59.000Z"
         },
         {
           "title": "以色列反政府示威演變成暴力衝突 數十人受傷",
@@ -146,7 +146,16 @@
           "url": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss",
           "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
+        },
+        {
+          "title": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
+          "summary": "【伊朗称一艘油轮在霍尔木兹海峡以东触雷起火】财联社12月21日电，伊朗军队海军当地时间21日凌晨表示，一艘油轮在关闭雷达系统的情况下，无视先前的警告，擅自进入了霍尔木兹海峡以东的限制区域，随后该油轮触雷起火。",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2567136",
+          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
+          "time": "12/21 05:23",
+          "fetchedAt": "2026-12-20T21:23:15.000Z"
         },
         {
           "title": "以防长：若90天内哈马斯未能解除武装 以方将自行采取行动",
@@ -174,15 +183,6 @@
           "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
           "time": "12/21 02:40",
           "fetchedAt": "2026-12-20T18:40:37.000Z"
-        },
-        {
-          "title": "也门胡塞武装称袭击沙特天然气公司、港口及输油泵站",
-          "summary": "【也门胡塞武装称袭击沙特天然气公司、港口及输油泵站】财联社12月21日电，也门胡塞武装当地时间20日晚间发表声明称，胡塞武装实施了三次军事行动，分别打击了沙特阿拉伯的多个目标。声明称，第一次行动以沙特天然气公司、民用工业设施和吉达港...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2567124",
-          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/21 02:37",
-          "fetchedAt": "2026-12-20T18:37:49.000Z"
         }
       ]
     },
@@ -192,49 +192,49 @@
       "description": "人工智能、模型、智能硬件与 AI 产品动态。",
       "items": [
         {
-          "title": "AI方向有一条新动态，适合继续跟进原文细节。",
-          "summary": "AI方向有一条新动态，适合继续跟进原文细节。",
+          "title": "谷歌2026年回顾：代理时代的研究突破",
+          "summary": "回顾谷歌一年来所取得的进步，它改变了人们工作、创造和解决问题的方式。",
           "source": "Google AI",
           "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
           "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "下载：改变好莱坞的长寿叙事",
-          "summary": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。寻求长寿的人通常都是坏人。一对夫妇想要翻转剧本。可怜的黛米·摩尔。或者更确切地说，她在《物质》中的中...",
+          "summary": "这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情。寻求长寿的人通常都是坏人。一对夫妇想要翻转剧本。可怜的黛米摩尔。或者更确切地说，她在《物质》中的中年...",
           "source": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
           "image": "https://wp.technologyreview.com/wp-content/uploads/2024/10/stack-169.jpg?w=840",
           "time": "12/18",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "微软首席执行官萨蒂亚纳德拉警告人工智能有利于网络攻击者并敦促实验室优先考虑防御",
+          "title": "AI方向有一条新动态，适合继续跟进原文细节。",
           "summary": "微软首席执行官萨蒂亚·纳德拉 (Satya Nadella) 同意摩根大通首席执行官杰米·戴蒙 (Jamie Dimon) 的观点，戴蒙将付费人工智能实验室用于网络防御与从纵火犯那里购...",
           "source": "The Decoder",
           "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
           "image": "https://the-decoder.com/wp-content/uploads/2026/12/fire_defense_cyberscurity.png",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "AI方向有一条新动态，适合继续跟进原文细节。",
+          "title": "生物医学 EmbeddingGemma 简介",
           "summary": "使用 EmbeddingGemma 为生物医学构建跨文本、图像和单细胞数据的私有多模式搜索和分类。",
           "source": "Google AI",
           "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/FINAL__2_-__A__BLOG-IMG__Embedd.max-600x600.format-webp.webp",
           "time": "12/18",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "为什么人们并不总是参与长寿研究",
+          "title": "AI方向有一条新动态，适合继续跟进原文细节。",
           "summary": "想象一下场景：一位女性敏锐地意识到衰老对她的身体造成的损害。她因此失去了工作。她想找到一种方法来减缓或可能逆转一些身体影响。你能同情一下吗？这些努力在电影和电视节目中通常是命运多舛的，...",
           "source": "MIT Technology Review",
           "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
           "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_CheckUp.jpg?resize=1200,600",
           "time": "12/18",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "据报道，紧张的贷款机构正在关闭 OpenAI 五年期贷款的大门",
@@ -243,7 +243,7 @@
           "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
           "image": "https://the-decoder.com/wp-content/uploads/2026/02/openai_logos_wall_money.png",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         }
       ]
     },
@@ -259,16 +259,34 @@
           "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
           "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/046a/live/2af60190-fc4e-11f1-a6aa-3337ec24d3a5.jpg",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "“我们都是Jacky”：纽约人在悲痛与愤怒中送别梁杰财",
-          "summary": "数百名悼念者聚集在布鲁克林参加梁杰财的葬礼。现场气氛肃穆而悲伤。他的移民经历和遭遇引发人们的共鸣，人群中多次响起“我们都是Jacky”的呼声。 Lexi Parra/The New Y...",
+          "title": "日本大幅增加军费开支，对中国保持警惕",
+          "summary": "日本政府公布新的国家安全战略，未来五年的军费开支将增至创纪录的4100亿美元，增幅达54%。日本对中国日益增长的军事实力以及来自朝鲜和俄罗斯的威胁感到担忧。 Kim Kyung-Hoo...",
           "source": "纽约时报中文网",
-          "url": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-service/?utm_source=RSS",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-articleLarge.jpg",
-          "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "url": "https://cn.nytimes.com/asia-pacific/20261221/japan-china-takaichi-military-defense/?utm_source=RSS",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-articleLarge.jpg",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
+        },
+        {
+          "title": "在人工智能時代，還能公平地評核學生嗎？",
+          "summary": "隨着生成式人工智能在撰寫文章和完成作業方面的能力愈來愈強，大學不得不重新思考如何評核學生。",
+          "source": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/c6744j0029n3o/trad?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9c3f/live/c13380b0-fcee-11f1-8146-b7058b3e0bf9.png",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
+        },
+        {
+          "title": "美参议院委员会要求提交有关芯片流向中国的情报报告",
+          "summary": "该委员会还在寻求黄乐及与其有关联的企业的情报记录。参议院质询商务部长及此后的行动表明，新一届国会将对设法获取美国先进芯片的中国企业网络展开强有力调查。 Ulet Ifansasti f...",
+          "source": "纽约时报中文网",
+          "url": "https://cn.nytimes.com/usa/20261221/senate-intelligence-chips-china/?utm_source=RSS",
+          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-spy-chip-tjpw/18dc-spy-chip-tjpw-articleLarge.jpg",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "以色列反政府示威演變成暴力衝突 數十人受傷",
@@ -277,34 +295,16 @@
           "url": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss",
           "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "现场图集：梁杰财葬礼在纽约举行",
-          "summary": "大批民众前来悼念，纽约市长和纽约州长等官员出席。市长马姆达尼在葬礼上致悼词，他形容梁杰财是一名努力打拼的移民，他身上体现了无数移民追求美好生活的梦想。 Lexi Parra/The N...",
+          "title": "《沙丘3》中国首映取消，服装灵感源自达赖喇嘛“踩雷”？",
+          "summary": "此前《沙丘3》服装设计师曾表示，主角保罗一套服装的设计灵感来源于达赖喇嘛。北京视达赖喇嘛为寻求西藏独立的分裂主义者，长期以来一直试图削弱他的影响力。 Maria Teresa Hern...",
           "source": "纽约时报中文网",
-          "url": "https://cn.nytimes.com/usa/20261219/jacky-liang-funeral-photos/?utm_source=RSS",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-visual-promo/18met-funeral-visual-06-lkcm-articleLarge.jpg",
-          "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
-        },
-        {
-          "title": "日本批准大幅增加防衛開支 稱面臨「強烈危機感」",
-          "summary": "該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。",
-          "source": "BBC 中文",
-          "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/afc7/live/e5009a90-fb55-11f1-8179-a9cbd7e1acc8.jpg",
-          "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
-        },
-        {
-          "title": "还原梁杰财之死：短短六分钟内究竟发生了什么？",
-          "summary": "一场地铁偶遇如何升级为残酷暴力？通过查阅现场视频和监控、数十次采访以及法庭记录，时报试图拼凑出梁杰财案尽可能完整的经过，还原一次晚间通勤如何演变成致命惨剧。 Ryan Murphy f...",
-          "source": "纽约时报中文网",
-          "url": "https://cn.nytimes.com/usa/20261218/jacky-liang-subway-attack-encounter/?utm_source=RSS",
-          "image": "https://static01.nyt.com/images/2026/12/18/multimedia/17met-subway-ticktock-print/17met-subway-ticktock-mjtq-articleLarge.jpg",
-          "time": "12/18",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "url": "https://cn.nytimes.com/china/20261221/dune-part-three-china-canceled/?utm_source=RSS",
+          "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-dune-china-lgbt/19cul-dune-china-lgbt-articleLarge.jpg",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         }
       ]
     },
@@ -314,13 +314,13 @@
       "description": "市场、公司、消费、宏观经济与投资观察。",
       "items": [
         {
-          "title": "海外绿色债券融资能走多远？",
-          "summary": "姜梦楠：从绿色主权债券到企业跨境融资，中国已在探索利用海外资本支持绿色发展。但这一融资渠道能否进一步拓展，仍面临市场和政策层面的限制。",
+          "title": "当英国议会难以定义一只猫",
+          "summary": "殷岳：《猫法案》几乎不存在真正的障碍，但就是难以落地。所谓的“公众咨询”，不断被异化成政治表演和程序道德。",
           "source": "FT 中文网",
-          "url": "https://www.ftchinese.com/story/632737ab-cc1c-43db-96d0-eecce4b180b4",
+          "url": "https://www.ftchinese.com/story/b548e154-2f0d-413b-ac58-a249aa19cc01",
           "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "参议院在英伟达丑闻中批准人工智能芯片出口管制法案，并将其发送给众议院",
@@ -329,43 +329,43 @@
           "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
           "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "2026年，中国车企在欧洲不再只拼销量",
-          "summary": "张冬方：相比凭借价格和性价比赢取市场，中国品牌向上突围高端市场的难度要大得多。",
+          "title": "一周世界舆论聚焦：日本“无核三原则”与韩美关系的变迁",
+          "summary": "曹辛：日本从一段时间内试图冲击并修改“无核三原则”到上周的妥协，体现出其所受到的国内外舆论制约。同时韩美关系紧张，未来充满不确定性。",
           "source": "FT 中文网",
-          "url": "https://www.ftchinese.com/story/5f0a6e32-73c6-415b-af60-1e160f27e675",
-          "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
-        },
-        {
-          "title": "Anthropic 阻止 Claude 被用来预训练新的人工智能模型",
-          "summary": "自成立以来，Anthropic 也与人工智能安全运动密切相关。",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108556064-1795129228949-gettyimages-2305334314-ANTHROPIC_IPO.jpeg?v=1796758272&w=1920&h=1080",
+          "url": "https://www.ftchinese.com/story/1bba7bb3-ebce-4f46-8706-ca10d210d1c9",
+          "image": "https://d1sh1cgb4xvhl.cloudfront.net/unsafe/1200x630/picture/2026/12/c706f83b-2064-4375-9d97-883c274a798c.jpg",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "尊界刹车门，通报不是终点",
-          "summary": "刘远举：虽然本次通报明确责任主体是江淮的设计环节，但公众很难把“华为高管表态”和“鸿蒙智行产品风波”完全切割。这也是华为及其合作方将长期面对的一个难题。",
+          "title": "卢比奥证实，霍尔木兹袭击仍在继续，美国尚未接近解决伊朗战争",
+          "summary": "在接受福克斯新闻采访时，当被问及美国是否更接近解决冲突时，卢比奥说“不”。",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
+        },
+        {
+          "title": "海外绿色债券融资能走多远？",
+          "summary": "姜梦楠：从绿色主权债券到企业跨境融资，中国已在探索利用海外资本支持绿色发展。但这一融资渠道能否进一步拓展，仍面临市场和政策层面的限制。",
           "source": "FT 中文网",
-          "url": "https://www.ftchinese.com/story/39126861-80cb-4b7a-8d2b-3894d4342670",
+          "url": "https://www.ftchinese.com/story/632737ab-cc1c-43db-96d0-eecce4b180b4",
           "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "财经方向有一条新动态，适合继续跟进原文细节。",
           "summary": "财经方向有一条新动态，适合继续跟进原文细节。",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108551595-17946921552026-11-14t212643z_1486324575_rc2xnoaitehx_rtrmadp_0_space-spacex-starship.jpeg?v=1794692167&w=1920&h=1080",
+          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         }
       ]
     },
@@ -375,58 +375,58 @@
       "description": "消费电子、互联网产品、平台生态与新硬件。",
       "items": [
         {
-          "title": "这一年人工智能变得更好，但反对声音却变得更严重",
-          "summary": "今天，Verge 高级人工智能记者 Hayden Field 回来参加我们的年终人工智能回顾，我们将深入探讨您对人工智能的问题以及我们如何报道它。我们有很多事情要讲。今年人工智能从聊天...",
+          "title": "科技方向有一条新动态，适合继续跟进原文细节。",
+          "summary": "科技方向有一条新动态，适合继续跟进原文细节。",
           "source": "The Verge",
           "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "iPhone 失去服务时可尝试的 5 个 Apple CarPlay 解决方法",
-          "summary": "如果您必须开车前往没有手机服务的地方，您可以将一些内容下载到您的 iPhone 上。不幸的是，Siri 基本上是一个失败的事业。",
+          "title": "您应该设置的 5 个重要的 Microsoft 365 安全设置",
+          "summary": "保护您的云数据免受人工智能驱动的网络钓鱼。了解您现在必须配置哪五项 Microsoft 365 安全设置才能确保在线安全。",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service/",
-          "image": "https://www.engadget.com/img/gallery/5-apple-carplay-workarounds-to-try-when-your-iphone-loses-service/l-intro-1796851394.jpg",
+          "url": "https://www.engadget.com/2345206/important-microsoft-365-security-settings-should-set-up/",
+          "image": "https://www.engadget.com/img/gallery/5-important-microsoft-365-security-settings-you-should-set-up/l-intro-1797253399.jpg",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "科技方向有一条新动态，适合继续跟进原文细节。",
-          "summary": "探索如何与代理有效合作。",
+          "summary": "科技方向有一条新动态，适合继续跟进原文细节。",
           "source": "Apple Developer",
           "url": "https://developer.apple.com/news/?id=35iax50x",
           "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "是什么导致 2026 年出现异常炎热和暴风雨？厄尔尼诺现象只是答案的一部分。",
-          "summary": "科技方向有一条新动态，适合继续跟进原文细节。",
+          "title": "科技方向有一条新动态，适合继续跟进原文细节。",
+          "summary": "整个月的全球平均地表气温比工业化前时代高出2摄氏度以上。",
           "source": "Ars Technica",
           "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
           "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2299705386-1152x648.jpg",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "科技方向有一条新动态，适合继续跟进原文细节。",
-          "summary": "了解 2026 年 11 月期间在稳定版和 Beta 版网络浏览器中推出的一些有趣功能。",
+          "title": "11 月新增网络平台",
+          "summary": "了解 2026 年 11 月期间稳定版和 Beta 版网络浏览器中推出的一些有趣功能。",
           "source": "web.dev",
           "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
           "image": "https://web.dev/static/blog/web-platform-11-2026/image/cover.png",
           "time": "12/14",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "发货意向：JPEG XL",
-          "summary": "新的图像格式出现在浏览器中的情况并不常见。在 2000 年代初期，我们有 JPEG、GIF 和 PNG。 2010 年代给了我们 WebP，这只是 JPEG 的一个小小的进步。但 20...",
+          "title": "科技方向有一条新动态，适合继续跟进原文细节。",
+          "summary": "译：It isn’t often that new image formats land in browsers. In the early 2000s we had JPEG, GI...",
           "source": "Mozilla Hacks",
           "url": "https://hacks.mozilla.org/2026/08/intent-to-ship-jpeg-xl/",
           "image": "https://hacks.mozilla.org/wp-content/uploads/2026/08/progressive-stages.avif",
           "time": "08/24",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         }
       ]
     },
@@ -442,16 +442,16 @@
           "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "这台宝马发动机看起来很完美。然后机械师发现了问题",
-          "summary": "低里程 2019 年 BMW 740i B58 发动机显示出不寻常的气缸壁点蚀，令人沮丧的是其更换原因尚不清楚。",
+          "summary": "汽车方向有一条新动态，适合继续跟进原文细节。",
           "source": "Motor1",
           "url": "https://www.motor1.com/news/819363/bmw-740i-b58-engine-teardown/",
           "image": "https://cdn.motor1.com/images/mgl/NG6mp9/s3/bmw-b58-3.0-liter-turbo-engine-teardown.jpg",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "Rivian 认为它可以缩小特斯拉在自动驾驶领域的领先优势——具体方法如下",
@@ -460,16 +460,16 @@
           "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/18",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "这个人拥有令人难以置信的福特野马收藏。这是里面的内容",
-          "summary": "视频展示了从稀有的萨林车到两只狐身原型车之一的一切。",
+          "title": "汽车方向有一条新动态，适合继续跟进原文细节。",
+          "summary": "汽车方向有一条新动态，适合继续跟进原文细节。",
           "source": "Motor1",
           "url": "https://www.motor1.com/news/819388/ford-mustang-collection-video/",
           "image": "https://cdn.motor1.com/images/mgl/2N9mWz/s3/ford-mustang-collection.jpg",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "特斯拉度过2026年悄然退出汽车业务",
@@ -478,16 +478,16 @@
           "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/17",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "汽车方向有一条新动态，适合继续跟进原文细节。",
-          "summary": "从史蒂夫·麦奎因的标志性野马到《疯狂麦克斯》的沙漠混乱，这五场电影汽车追逐带来了令人难忘的汽车动作。",
+          "summary": "汽车方向有一条新动态，适合继续跟进原文细节。",
           "source": "Motor1",
           "url": "https://www.motor1.com/news/819323/five-most-thrilling-car-chases-movie-history/",
           "image": "https://cdn.motor1.com/images/mgl/BRo44/s3/screenshots-baby-driver.jpg",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         }
       ]
     },
@@ -497,31 +497,31 @@
       "description": "主机、PC、移动游戏、产业新闻与玩家文化。",
       "items": [
         {
-          "title": "游戏方向有一条新动态，适合继续跟进原文细节。",
-          "summary": "游戏方向有一条新动态，适合继续跟进原文细节。",
+          "title": "明星称《复仇者联盟：世界末日》的罗素兄弟在执导时会互相矛盾",
+          "summary": "据几位资深漫威明星透露，《复仇者联盟：世界末日》的导演乔·罗素和安东尼·罗素在向演员们发出指示时有时会互相矛盾。",
           "source": "IGN",
-          "url": "https://www.ign.com/articles/avengers-doomsday-defies-negative-reviews-with-biggest-opening-weekend-in-domestic-box-office-history-at-365-million",
-          "image": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
+          "url": "https://www.ign.com/articles/avengers-doomsdays-russo-brothers-would-contradict-each-other-while-directing-stars-say",
+          "image": "https://assets-prd.ignimgs.com/2026/12/20/russo-brothers-avengers-doomsday-1797807696107.png",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "Epic 现在每天赠送一款免费游戏，这是下一款",
+          "title": "Epic 现在每天赠送一款免费游戏，这是下一款游戏",
           "summary": "Epic Games Store 继续每周赠送一款免费游戏，本周的产品又是一个不错的发现，而且价格无与伦比。每周四上午 8 点（太平洋时间）/11 点（东部时间），Epic 都会提供至...",
           "source": "GameSpot",
           "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
           "image": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
           "time": "06/18",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "“我们都不想去他妈的死”——蒂莫西·查拉梅 (Timothée Chalamet) 呼吁人工智能护栏来结束 SNL 演出",
-          "summary": "《沙丘：第三部分》明星 Timothée Chalamet 在他最新的 SNL 主持人亮相结束时呼吁当权者为人工智能设置护栏，“因为我们都不想死。”",
+          "title": "丹尼斯·维伦纽瓦表示“我不会评判使用人工智能的电影制作人”，并证实《沙丘：第三部分》中没有使用任何人工智能",
+          "summary": "尽管导演丹尼斯·维伦纽瓦没有使用人工智能来帮助制作《沙丘：第三部分》，但他不会“评判在电影中使用人工智能的电影制作人”——只要它不取代“人类创造力”。",
           "source": "IGN",
-          "url": "https://www.ign.com/articles/we-dont-all-want-to-fking-die-timothee-chalamet-closes-snl-gig-calling-for-ai-guardrails",
-          "image": "https://assets-prd.ignimgs.com/2026/12/20/timothee-chalamet-snl-1797785339626.png",
+          "url": "https://www.ign.com/articles/denis-villeneuve-says-i-dont-judge-filmmakers-who-are-using-ai-confirms-none-was-used-in-dune-part-3",
+          "image": "https://assets-prd.ignimgs.com/2026/12/03/dun3-11092rv2-1796335715504.webp",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "Skydance 宣布推出新光环电影和魔兽争霸电视剧",
@@ -530,25 +530,25 @@
           "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
           "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Halo.jpg?w=300",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "《生化奇兵》和《犹大》的创作者 Ken Levine 表示，《GTA 6》“给整个行业带来了火花”",
-          "summary": "传奇游戏设计师 Ken Levine（《生化奇兵》、《生化奇兵：无限》、《网络奇兵 2》）在 Rockstar Games 的母公司 Take-Two Interactive 工作。因...",
+          "title": "凯文·费奇在“家庭作业”批评中承认漫威宇宙的互联性是“我们的礼物也是我们的诅咒”",
+          "summary": "漫威电影宇宙的领军人物凯文·费奇承认，在电影问世近 20 年后，漫威电影宇宙的互联性既是“我们的礼物，也是我们的诅咒”。",
           "source": "IGN",
-          "url": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
-          "image": "https://assets-prd.ignimgs.com/2026/12/17/ss-1208d51a8d016ab28a652b23c3d08c21c87f9acc-1920x1080-1797549903160.jpg",
-          "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "url": "https://www.ign.com/articles/kevin-feige-admits-the-mcus-interconnectivity-is-our-gift-and-our-curse-amid-homework-criticisms",
+          "image": "https://assets-prd.ignimgs.com/2026/12/16/avengersdoomsday-endingexplained-blogroll-1797392974189.jpg",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "在上一个项目失败后，Spligate Dev 推出了新游戏，但它们不会上线",
-          "summary": "开发商 1047 Games 已经透露了他们接下来要制作的游戏，而且看起来它不会像该工作室过去的游戏那样。该工作室在一份声明中表示，目前正在制作多款不同类型的游戏原型，这些游戏“比工作...",
+          "summary": "开发商 1047 Games 已经透露了他们接下来要制作的游戏，看起来它不会像该工作室过去的游戏那样。该工作室在一份声明中表示，目前正在制作多款不同类型的游戏原型，这些游戏“比工作室之...",
           "source": "GameSpot",
           "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
           "image": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         }
       ]
     },
@@ -558,22 +558,22 @@
       "description": "开发者工具、开源、代码平台、工程效率与安全。",
       "items": [
         {
-          "title": "将自定义 CodeQL 查询添加到代码扫描",
+          "title": "开发方向有一条新动态，适合继续跟进原文细节。",
           "summary": "了解如何在高级设置中配置选项并添加自定义 CodeQL 查询。将自定义 CodeQL 查询添加到代码扫描一文首先出现在 GitHub 博客上。",
           "source": "GitHub Engineering",
           "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
           "image": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
-          "summary": "截至今天，即 2026 年 12 月 18 日，我们已在所有 GitHub Copilot 体验（包括 Copilot 聊天、内联编辑、询问和代理模式以及代码完成）中弃用了以下模型。于...",
+          "title": "开发方向有一条新动态，适合继续跟进原文细节。",
+          "summary": "开发方向有一条新动态，适合继续跟进原文细节。",
           "source": "GitHub Blog",
           "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
           "image": "https://blog.github.com/changelog-social/deprecations.jpg",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "在 RPKI 中断期间观察 BGP",
@@ -582,16 +582,16 @@
           "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
           "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5051ZK2Z7HG3N0AJFVK868.png",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "我收到了每个人的双子座聊天标题的实时动态",
+          "title": "孟加拉国多家银行暂停数字服务以应对网络攻击风险",
           "summary": "开发方向有一条新动态，适合继续跟进原文细节。",
           "source": "Hacker News",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+          "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+          "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/21/958774293_1163474376604259_7236808922808770640_n.jpg",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "译：Meet the 开发者 shaping the next wave of Android XR apps",
@@ -600,16 +600,16 @@
           "url": "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026",
           "image": "https://developer.android.com/static/blog/assets/1216_ABL_187_Aura_feature_drop_moment_x_Catalyst_Program_03_b07bcbc389_VwNoY.webp",
           "time": "12/17",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "Swift 的新增功能：2026 年 12 月版",
+          "title": "开发方向有一条新动态，适合继续跟进原文细节。",
           "summary": "开发方向有一条新动态，适合继续跟进原文细节。",
           "source": "Swift.org",
           "url": "https://www.swift.org/blog/whats-new-in-swift-december-2026/",
           "image": "https://www.swift.org/apple-touch-icon-180x180.png",
           "time": "12/18",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         }
       ]
     },
@@ -619,31 +619,31 @@
       "description": "影像、城市、效率工具、文化消费和日常灵感。",
       "items": [
         {
-          "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
-          "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的...",
+          "title": "一起盘算盘算，2026 到底哪家盘划算？",
+          "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文",
           "source": "少数派",
-          "url": "https://sspai.com/post/121048",
-          "image": "https://rssfile.sspai.com/2026/12/19/article/00a67ee0-8bc2-8cb1-efbd-daf701b9b233.jpeg?imageMogr2/auto-orient/format/webp/ignore-error/1",
-          "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "url": "https://sspai.com/post/121117",
+          "image": "https://rssfile.sspai.com/2026/12/21/article/a8007ce0-5c5f-d3c3-3321-1138894f9108.jpeg?imageMogr2/auto-orient/ignore-error/1",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "生活方向有一条新动态，适合继续跟进原文细节。",
+          "title": "我是一名交易作家，这些是我本周的十大科技交易",
           "summary": "M5 MacBook Air、所有主流 AirPods、Apple Watch SE 3、Kindle Colorsoft 等均以优惠价格出售。",
           "source": "Lifehacker",
           "url": "https://lifehacker.com/tech/best-tech-deals-this-week?utm_medium=RSS",
           "image": "https://lifehacker.com/imagery/articles/01JVZABKMFK8VHA1KJ8C41P3B1/hero-image.jpg",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "装了啥：少数派编辑部的年度应用",
-          "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答...",
+          "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+          "summary": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Passwor...",
           "source": "少数派",
-          "url": "https://sspai.com/prime/story/zhuanglesha-261219",
-          "image": "https://rssfile.sspai.com/12/19/2026/article/11e5ba5a-9f53-a705-81c4-d4872c574edd.png?imageMogr2/auto-orient/ignore-error/1",
-          "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "url": "https://sspai.com/post/121121",
+          "image": "https://rssfile.sspai.com/12/21/2026/article/506d4bf8-bf2c-b139-4e11-11318d326981.png?imageMogr2/auto-orient/ignore-error/1",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "“健康年龄”分数实际上只是虚荣分",
@@ -652,16 +652,16 @@
           "url": "https://lifehacker.com/health/what-that-health-age-score-actually-means?utm_medium=RSS",
           "image": "https://lifehacker.com/imagery/articles/01MA4TCCDJMF7XMFHDYHJPTZ2Z/hero-image.jpg",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "中国古代寺庙认神指南",
-          "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引...",
+          "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+          "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的...",
           "source": "少数派",
-          "url": "https://sspai.com/post/119975",
-          "image": "https://rssfile.sspai.com/2026/12/03/081041501391f590e57d4186156a7fb5.jpg?imageMogr2/auto-orient/ignore-error/1",
+          "url": "https://sspai.com/post/121048",
+          "image": "https://rssfile.sspai.com/2026/12/19/article/00a67ee0-8bc2-8cb1-efbd-daf701b9b233.jpeg?imageMogr2/auto-orient/ignore-error/1",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "如果您注销，谷歌现在会限制搜索结果（但有一个解决方法）",
@@ -670,7 +670,7 @@
           "url": "https://lifehacker.com/tech/google-restricting-logged-out-search-results?utm_medium=RSS",
           "image": "https://lifehacker.com/imagery/articles/01MA576T5VZKT7X0BST23MKHA2/hero-image.jpg",
           "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         }
       ]
     },
@@ -680,22 +680,22 @@
       "description": "动画、漫画、声优、二次元文化和新番动态。",
       "items": [
         {
-          "title": "碧蓝之梦第3季动漫系列评论",
-          "summary": "如果你以前认为这个节目是愚蠢和粗俗的，那么，好吧，它仍然是。而且，到目前为止，您或多或少已经看过它两次了。",
+          "title": "译：Grand Blue Dreaming Season 3 动画 Series Review",
+          "summary": "动漫方向有一条新动态，适合继续跟进原文细节。",
           "source": "Anime News Network",
           "url": "https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617",
           "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gBF/cms/review.2/243617/grand-blue-dreaming-s3.png.jpg",
           "time": "12/18",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "译：Giant Ojosama 动画 Reveals Cast Member, Ending Theme Song",
-          "summary": "译：Hiroki Tōchi plays Orihito Fujido in January 11 动画",
+          "title": "巨型大城动画公布演员阵容、片尾主题曲",
+          "summary": "东地弘树在 1 月 11 日动画中饰演藤户织人",
           "source": "Anime News Network",
           "url": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
           "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH0/cms/news.10/244926/fujido-orihito.png.jpg",
           "time": "12/18",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "寓言第 2 季动画的第二个宣传视频揭示了片尾主题曲",
@@ -704,7 +704,7 @@
           "url": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
           "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIE/youtube/GKd8h4aYaEA.jpg",
           "time": "12/17",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "本周动画 - Wizards 'n' Shit",
@@ -713,7 +713,7 @@
           "url": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-17/.244858",
           "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gG0/cms/this-week-in-anime/244858/sylvia27.jpg",
           "time": "12/17",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "莫洛托夫以法语、现场直播和古利重播宣布龙珠戴玛",
@@ -722,7 +722,7 @@
           "url": "https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448",
           "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHH/cms/press-release.2/244448/animenewsnetwork-r183-molotov-350x200.png.jpg",
           "time": "12/17",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "班格梦想！这是我的Go！！！！ // Ave Mujica 动画公布主要预告片",
@@ -781,16 +781,16 @@
           "url": "https://petapixel.com/2026/12/20/we-built-a-six-camera-3d-christmas-photo-booth-for-dogs/",
           "image": "https://petapixel.com/assets/uploads/2026/12/eric-pare-christmas-dogs-header.jpg",
           "time": "12/21",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "欧洲南方天文台的超大望远镜发现了一颗具有独特化学成分的古老恒星",
-          "summary": "天文学家在银河系中发现了一颗不寻常的恒星，这可以帮助解释第一代恒星如何用更重的物质丰富宇宙……欧洲南方天文台的超大望远镜发现一颗具有独特化学成分的古代恒星的帖子首先出现在 DIY 摄影...",
+          "title": "罗马望远镜捕捉到星系团 Abell 3128：深入探索",
+          "summary": "美国宇航局的南希·格蕾丝·罗马太空望远镜在对阿贝尔 3128 星系团的一次观测中捕获了数十万个星系。该星系团...罗马望远镜捕获阿贝尔 3128 星系团：深度潜水首先出现在 DIY 摄...",
           "source": "DIY Photography",
-          "url": "https://www.diyphotography.net/esos-very-large-telescope-finds-an-ancient-star-with-a-unique-chemistry/",
-          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/vlt-desi1917-cover-300x169.jpg",
-          "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "url": "https://www.diyphotography.net/roman-telescope-captures-galaxy-cluster-abell-3128-a-deep-dive/",
+          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/roman-abell-3128-cover-300x169.jpg",
+          "time": "12/21",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "哈苏 2026 年：质量没有数量",
@@ -799,16 +799,16 @@
           "url": "https://petapixel.com/2026/12/20/hasselblad-in-2026-quality-without-quantity/",
           "image": "https://petapixel.com/assets/uploads/2026/12/hasselblad-recap-2026-featured-1600x840.jpg",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "AstroStakr：没有生成人工智能的天文摄影处理软件",
-          "summary": "天文摄影师在捕获一整夜的数据后花费大量时间处理图像。典型的深空图像可能包含数百个个体...... AstroStakr：没有生成人工智能的天文摄影处理软件首先出现在 DIY Photo...",
+          "title": "欧洲南方天文台的超大望远镜发现了一颗具有独特化学成分的古老恒星",
+          "summary": "天文学家在银河系中发现了一颗不寻常的恒星，这可以帮助解释第一代恒星如何用更重的物质丰富宇宙……欧洲南方天文台的超大望远镜发现一颗具有独特化学成分的古代恒星的帖子首先出现在 DIY 摄影...",
           "source": "DIY Photography",
-          "url": "https://www.diyphotography.net/astrostakr-astrophotography-processing-software-with-no-generative-ai/",
-          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/AstroStakr-cover-300x169.jpg",
+          "url": "https://www.diyphotography.net/esos-very-large-telescope-finds-an-ancient-star-with-a-unique-chemistry/",
+          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/vlt-desi1917-cover-300x169.jpg",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
           "title": "钱德拉 X 射线望远镜在太空中发现宇宙圣诞树和鲁道夫",
@@ -817,16 +817,16 @@
           "url": "https://petapixel.com/2026/12/20/chandra-x-ray-telescope-finds-a-cosmic-christmas-tree-and-rudolph-in-space/",
           "image": "https://petapixel.com/assets/uploads/2026/12/chandra-christmas-images-featured.jpg",
           "time": "12/20",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         },
         {
-          "title": "詹姆斯·韦伯在古代星系中探测到宇宙的第一颗恒星",
-          "summary": "天文学家长期以来一直预测，第一批恒星是由几乎纯净的氢和氦云形成的。这些恒星在宇宙包含重要恒星之前就出现了……詹姆斯·韦伯在古代星系中检测到宇宙的第一颗恒星的帖子首先出现在 DIY 摄影...",
+          "title": "AstroStakr：没有生成人工智能的天文摄影处理软件",
+          "summary": "天文摄影师在捕获一整夜的数据后花费大量时间处理图像。典型的深空图像可能包含数百个个体...... AstroStakr：没有生成人工智能的天文摄影处理软件首先出现在 DIY Photo...",
           "source": "DIY Photography",
-          "url": "https://www.diyphotography.net/james-webb-detects-universes-first-stars-in-an-ancient-galaxy/",
-          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/jwst-first-stars-cover-300x169.jpg",
-          "time": "12/19",
-          "fetchedAt": "2026-12-20T21:29:40.005Z"
+          "url": "https://www.diyphotography.net/astrostakr-astrophotography-processing-software-with-no-generative-ai/",
+          "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/AstroStakr-cover-300x169.jpg",
+          "time": "12/20",
+          "fetchedAt": "2026-12-21T05:24:39.177Z"
         }
       ]
     }
