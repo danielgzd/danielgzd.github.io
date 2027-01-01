@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01",
-  "generatedAt": "2027-01-01T06:40:28.394Z",
+  "updatedAt": "2027-01-02",
+  "generatedAt": "2027-01-01T19:45:26.386Z",
   "retentionDays": 10,
   "categories": [
     {
@@ -70,13 +70,22 @@
       "description": "美股指数、科技公司、美联储与全球资金动态，优先来自财联社公开电报。",
       "items": [
         {
+          "title": "OpenAI、Anthropic、Google、Meta 和其他人工智能公司将受到纽约 RAISE 法案的监管，该法案于 1 月 1 日生效",
+          "summary": "2025 年通过的人工智能安全法《RAISE 法案》于周五生效。六大人工智能实验室将有更严格的安全事件报告要求。",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
           "title": "会议纪要显示，美联储官员预计未来将有更多加息，其中一些官员愿意采取更大幅度的举措",
           "summary": "美联储周三发布了 12 月 8 日至 9 日会议纪要。",
           "source": "CNBC",
           "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
           "image": "https://image.cnbcfm.com/api/v1/image/108567671-1796847003198-gettyimages-2308477161-AFP_E2239B4.jpeg?v=1796847026&w=1920&h=1080",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "周五你需要知道的隔夜全球要闻：特朗普称尚未决定是否再袭伊朗；美股连续第四年上涨；2026年布伦特原油大涨超48% 白银期货下跌40%",
@@ -113,15 +122,6 @@
           "image": "https://image.cnbcfm.com/api/v1/image/108302255-1777989618743-gettyimages-2235601629-AXIOS_MEDIA_TRENDS.jpeg?v=1778105147&w=1920&h=1080",
           "time": "12/31",
           "fetchedAt": "2026-12-31T06:06:29.308Z"
-        },
-        {
-          "title": "随着投资者评估美联储会议纪要，短期国债收益率小幅走低",
-          "summary": "投资者权衡美联储 12 月会议纪要。",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
-          "time": "12/31",
-          "fetchedAt": "2026-12-31T06:06:29.308Z"
         }
       ]
     },
@@ -130,6 +130,42 @@
       "label": "中东",
       "description": "中东安全局势、外交进展、能源运输与市场影响，优先来自财联社公开电报。",
       "items": [
+        {
+          "title": "以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责",
+          "summary": "【以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责】财联社1月2日电，据巴勒斯坦方面1月1日消息，以军无人机当天晚些时候再度空袭加沙地带中部代尔拜拉赫，造成1人死亡、多人受伤。自当天黎明以来，加沙地带累计已有20人死亡。巴勒斯坦副...",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2579292",
+          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
+          "time": "01/02 02:33",
+          "fetchedAt": "2027-01-01T18:33:09.000Z"
+        },
+        {
+          "title": "联黎部队在任务期限结束后开始分阶段撤离",
+          "summary": "【联黎部队在任务期限结束后开始分阶段撤离】财联社1月2日电，当地时间1月1日，联合国驻黎巴嫩临时部队（联黎部队）宣布，在2026年12月31日任务期限届满后，已开始安全有序地撤离，预计撤离进程将于2027年底完成。联黎部队在一份声明...",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2579288",
+          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
+          "time": "01/02 01:06",
+          "fetchedAt": "2027-01-01T17:06:55.000Z"
+        },
+        {
+          "title": "美国称扣押数亿美元“关联伊朗”的加密货币资产",
+          "summary": "【美国称扣押数亿美元“关联伊朗”的加密货币资产】财联社1月1日电，美军中央司令部2026年12月31日通报，美方过去2个月内查获一批关联伊朗中央银行的加密货币资产，价值1.25亿美元。加上2026年10月通报的一批，美国政府过去一年...",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2579279",
+          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
+          "time": "01/01 21:33",
+          "fetchedAt": "2027-01-01T13:33:13.000Z"
+        },
+        {
+          "title": "土耳其伊斯坦布尔举行大规模集会声援巴勒斯坦",
+          "summary": "【土耳其伊斯坦布尔举行大规模集会声援巴勒斯坦】财联社1月1日电，土耳其最大城市伊斯坦布尔举行大规模集会，声援巴勒斯坦、呼吁关注加沙地带人道主义局势。活动组织方称约有67万人参加。集会地点位于伊斯坦布尔欧洲一侧的加拉塔大桥附近。当天清...",
+          "source": "财联社电报",
+          "url": "https://www.cls.cn/detail/2579274",
+          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
+          "time": "01/01 20:56",
+          "fetchedAt": "2027-01-01T12:56:42.000Z"
+        },
         {
           "title": "黎真主党支持者再次封堵首都道路",
           "summary": "【黎真主党支持者再次封堵首都道路】当地时间2026年12月31日晚，黎巴嫩真主党支持者再次在首都贝鲁特及周边至少10处地点举行抗议活动。抗议者点燃轮胎，封堵道路。黎巴嫩政府军和国内安全部队在现场部署。2026年12月1日以来，黎巴嫩...",
@@ -147,42 +183,6 @@
           "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
           "time": "01/01 07:27",
           "fetchedAt": "2026-12-31T23:27:31.000Z"
-        },
-        {
-          "title": "周五你需要知道的隔夜全球要闻：特朗普称尚未决定是否再袭伊朗；美股连续第四年上涨；2026年布伦特原油大涨超48% 白银期货下跌40%",
-          "summary": "【周五你需要知道的隔夜全球要闻：特朗普称尚未决定是否再袭伊朗；美股连续第四年上涨；2026年布伦特原油大涨超48% 白银期货下跌40%】 1、美国总统特朗普接受电话采访时表示，他尚未决定是否要对伊朗再次发动大规模打击。 2、据美国投...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2579093",
-          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
-          "time": "01/01 06:48",
-          "fetchedAt": "2026-12-31T22:48:49.000Z"
-        },
-        {
-          "title": "胡塞武装呼吁民众立即撤离沙特利雅得马吉杜尔商业大厦",
-          "summary": "【胡塞武装呼吁民众立即撤离沙特利雅得马吉杜尔商业大厦】财联社12月31日电，当地时间12月31日，也门胡塞武装发言人叶海亚·萨雷亚发表声明，呼吁民众立即撤离沙特阿拉伯首都利雅得的马吉杜尔商业大厦，并要求大厦内所有工作人员及附近民众尽...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2577840",
-          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/31 07:01",
-          "fetchedAt": "2026-12-30T23:01:25.000Z"
-        },
-        {
-          "title": "中央气象台12月31日06时继续发布寒潮蓝色预警",
-          "summary": "【中央气象台12月31日06时继续发布寒潮蓝色预警】财联社12月31日电，中央气象台12月31日06时继续发布寒潮蓝色预警:受寒潮影响，预计，2026年12月31日08时至2027年1月3日08时，我国中东部大部气温普遍下降6~8°...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2577827",
-          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/31 06:12",
-          "fetchedAt": "2026-12-30T22:12:38.000Z"
-        },
-        {
-          "title": "中央气象台12月30日06时发布寒潮蓝色预警",
-          "summary": "【中央气象台12月30日06时发布寒潮蓝色预警】财联社12月30日电，中央气象台12月30日06时发布寒潮蓝色预警:受寒潮影响，预计，2026年12月30日08时至2027年1月3日08时，我国中东部大部气温普遍下降6~8°C，西北...",
-          "source": "财联社电报",
-          "url": "https://www.cls.cn/detail/2576311",
-          "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73f6e?auto=format&fit=crop&w=1200&q=80",
-          "time": "12/30 06:10",
-          "fetchedAt": "2026-12-29T22:10:36.000Z"
         }
       ]
     },
@@ -198,25 +198,25 @@
           "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
           "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
           "time": "12/29",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "哥本哈根如何规划清洁航运的前进道路",
-          "summary": "丹麦在气候变化绩效指数中名列前五，该指数追踪各国缓解气候变暖的努力。但国际运输（包括航运）是这个斯堪的纳维亚国家最大的产业之一，也是一个出了名的肮脏行业，占该国排放量的 57%。海浪从...",
+          "title": "直到呼吸感觉良好为止",
+          "summary": "“农场里可能发生凶杀案，”赫胥黎在墙上的屏幕上说道。 “三名嫌疑人，他们都还在现场。来吧，Cu。新鲜空气对你有好处。”他同时签了字，要么是为了讨好她，要么是因为这周他有了女儿，而且他的...",
           "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/map-jf27.jpg?w=840",
-          "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-1238235682-thumb.jpg?resize=1200,600",
+          "time": "01/01",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "前沿雷达#6：技术可重复性时代的思考",
-          "summary": "人择数学家莱文特·阿尔波格（Levent Alpöge）与克劳德一起证明了黎曼猜想，但他将这一成就描述为“失去了主要的指路明灯”。继艺术和代码之后，数学证明现在只需要一步之遥。 Fro...",
+          "title": "黑客度过了一个繁忙的假期，因为人工智能使网络攻击变得更便宜且更容易自动化",
+          "summary": "假期期间，数十起网络攻击袭击了企业和政府机构，迫使法国当局关闭公共服务，并促使美国多个州宣布进入紧急状态。微软的研究表明，单个攻击者只需花费 30 美元即可让 AI 代理工作数天。在大...",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
-          "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png",
-          "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+          "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas.png",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "我们于 2026 年 12 月公布的最新 AI 新闻",
@@ -225,25 +225,25 @@
           "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
           "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
           "time": "12/29",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "未来的职位：神经植入训练师",
-          "summary": "2023 年夏天的一个早晨，尼古拉斯·卡德 (Nicholas Card) 与气候活动家凯西·哈勒尔 (Casey Harrell) 一起参加了 84 节训练中的第一节，凯西·哈勒尔是...",
+          "title": "哥本哈根如何规划清洁航运的前进道路",
+          "summary": "丹麦在气候变化绩效指数中名列前五，该指数追踪各国缓解气候变暖的努力。但国际运输（包括航运）是这个斯堪的纳维亚国家最大的产业之一，也是一个出了名的肮脏行业，占该国排放量的 57%。海浪从...",
           "source": "MIT Technology Review",
-          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/JOVANAMugosa-jf27.jpg?resize=1200,600",
-          "time": "12/30",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+          "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/map-jf27.jpg?w=840",
+          "time": "12/31",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "批评者称克劳德使生物学问题变得比实际需要的更加复杂",
-          "summary": "专家们正在质疑另一个“克劳德猜想”，这是一个由人工智能根据 1 亿美元研究资助计划生成的假设。他们说克劳德忽视了生物和空间限制，并利用一系列可疑的类比来构建一个高度推测性的案例。这些批...",
+          "title": "SpaceXSI 推出 Grok 5 测试版，缩小与 OpenAI 和 Anthropic 的差距",
+          "summary": "Grok 5 是 SpaceX 平台上用于编码、工程和知识工作的新旗舰人工智能模型。独立测试显示其比其前身有很大进步，但 OpenAI 和 Anthropic 仍然领先。文章 Spac...",
           "source": "The Decoder",
-          "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
-          "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
-          "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+          "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         }
       ]
     },
@@ -253,13 +253,13 @@
       "description": "国际局势、社会议题与全球公共事件。",
       "items": [
         {
-          "title": "美國為何禁止銷售中國汽車？",
-          "summary": "美國禁止中國汽車在美銷售至2042年，稱保護本土產業免於「滅絕級」威脅。北京批評保護主義，此舉或加劇美中關係緊張？",
+          "title": "賴清德稱「和平不能只靠一紙協定」 元旦演說能看到些什麼",
+          "summary": "賴清德元旦新年談話在國際社會高度關注台海情勢、中國人民解放軍建軍百年，以及香港移交30週年的背景下登場。",
           "source": "BBC 中文",
-          "url": "https://www.bbc.com/zhongwen/articles/cv622jp56npzo/trad?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
+          "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/58ba/live/f8910550-05e5-11f2-83aa-1be806eb3ef7.jpg",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "一段婚外情的终结：间谍警告、特朗普的沉默与黄仁勋折戟",
@@ -268,25 +268,7 @@
           "url": "https://cn.nytimes.com/business/20261231/nvidia-jensen-huang-megaspeed-spy-trump/?utm_source=RSS",
           "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-videoLarge.jpg",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
-        },
-        {
-          "title": "廣州法院宣告恆大地產破產",
-          "summary": "去年8月，集團創始人許家印被深圳法院判處無期徒刑。是次再有旗下地產子公司被宣告破產，亦象徵該房地產巨頭帝國走向瓦解。",
-          "source": "BBC 中文",
-          "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss",
-          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
-        },
-        {
-          "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
-          "summary": "知情人士透露，马斯克旗下SpaceX的工程师曾秘密利用Anthropic的人工智能来训练其Grok聊天机器人。Anthropic察觉此事后，SpaceX和特斯拉员工都失去了访问权限。 ...",
-          "source": "纽约时报中文网",
-          "url": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/?utm_source=RSS",
-          "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-articleLarge.jpg",
-          "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "習近平新年賀詞冀台胞參與「和平發展」學者：論述轉趨「懷柔」",
@@ -295,7 +277,25 @@
           "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
           "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8351/live/c7aeae80-0516-11f2-8c99-63d4bb1b0bbe.png",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
+          "title": "马斯克如何蒸馏Anthropic的人工智能并被“抓包”",
+          "summary": "知情人士透露，马斯克旗下SpaceX的工程师曾秘密利用Anthropic的人工智能来训练其Grok聊天机器人。Anthropic察觉此事后，SpaceX和特斯拉员工都失去了访问权限。 ...",
+          "source": "纽约时报中文网",
+          "url": "https://cn.nytimes.com/technology/20261231/ai-elon-musk-spacex-anthropic-openai/?utm_source=RSS",
+          "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-articleLarge.jpg",
+          "time": "12/31",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
+          "title": "廣州法院宣告恆大地產破產",
+          "summary": "去年8月，集團創始人許家印被深圳法院判處無期徒刑。是次再有旗下地產子公司被宣告破產，亦象徵該房地產巨頭帝國走向瓦解。",
+          "source": "BBC 中文",
+          "url": "https://www.bbc.com/zhongwen/articles/ck5yy4y22745o/trad?at_medium=RSS&at_campaign=rss",
+          "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5b34/live/dee6ea30-05a3-11f2-9a30-6bb29e47c979.jpg",
+          "time": "01/01",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "间谍美人计？女律师被指在北京授意下接近美驻华外交官",
@@ -304,7 +304,7 @@
           "url": "https://cn.nytimes.com/china/20261231/china-spying-wilmerhale-lawyer/?utm_source=RSS",
           "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-articleLarge.jpg",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         }
       ]
     },
@@ -320,34 +320,34 @@
           "url": "https://www.ftchinese.com/story/099bfe7c-2f1b-4936-94fd-f7dbcd584b5c",
           "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "特朗普将加拿大汽车关税提高至35%",
-          "summary": "白宫表示，特朗普针对加拿大的最新关税行动是针对加拿大损害美国国家安全的行为而采取的。",
+          "title": "OpenAI、Anthropic、Google、Meta 和其他人工智能公司将受到纽约 RAISE 法案的监管，该法案于 1 月 1 日生效",
+          "summary": "2025 年通过的人工智能安全法《RAISE 法案》于周五生效。六大人工智能实验室将有更严格的安全事件报告要求。",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108579789-1798756159409-gettyimages-2208844252-CANADA-NIAGARA_FALLS-US-AUTO_IMPORTS-COUNTERMEASURES.jpeg?v=1798756290&w=1920&h=1080",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108105292-1740089513450-gettyimages-2200914039-mms18520_x5vokfi1.jpeg?v=1740089599&w=1920&h=1080",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "英国：盘点2026，展望2027",
           "summary": "何越：2026年，英国迎来了一位试图为国家重新确定发展方向的首相。2027年，伯纳姆能否获得英国选民对这一方向的民主授权，将成为英国政治的重要看点。",
           "source": "FT 中文网",
           "url": "https://www.ftchinese.com/story/52acf433-7545-40cc-af3e-993d3b0761a8",
-          "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
+          "image": "https://d1sh1cgb4xvhl.cloudfront.net/unsafe/1200x630/picture/2026/12/5df8e6fb-7bc0-46e5-93c2-e40c90a047b9.jpg",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "五角大楼称，中国已演练让美军介入台湾冲突",
-          "summary": "据五角大楼称，中国在扩大打击、封锁或夺取台湾岛屿的选择范围之际，已经演练了让美军介入台湾冲突的方法。",
+          "title": "特朗普将加拿大汽车关税提高至35%",
+          "summary": "白宫表示，特朗普对加拿大的最新关税行动是针对加拿大损害美国国家安全的行为而采取的。",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108579424-1798686387804-gettyimages-2308257933-vcg111686904856.jpeg?v=1798686411&w=1920&h=1080",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108579789-1798756159409-gettyimages-2208844252-CANADA-NIAGARA_FALLS-US-AUTO_IMPORTS-COUNTERMEASURES.jpeg?v=1798756290&w=1920&h=1080",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "一位经济学家的年终总结：当冷战是这个时代的“原生家庭”",
@@ -356,16 +356,16 @@
           "url": "https://www.ftchinese.com/story/1a4754fd-e085-48c4-bd4c-29194655f3d0",
           "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "美国联邦航空管理局 (FAA) 就人工智能公司航空航天情报公司 (Air Space Intelligence) 的潜在股权达成交易",
-          "summary": "美国联邦航空局周四宣布，它已与一家航空人工智能公司达成协议，以改善航空旅行并使现有基础设施现代化。",
+          "title": "数十年来最强烈的厄尔尼诺现象将在 2027 年推高航运和食品价格",
+          "summary": "1950 年以来最强烈的厄尔尼诺现象可能会导致 2027 年的运输成本和粮食价格上涨，因为天气会扰乱农作物生产并使货运路线变得复杂。",
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
-          "image": "https://image.cnbcfm.com/api/v1/image/108551470-17946086502026-11-13t221602z_198840201_rc24noan3kug_rtrmadp_0_usa-faa-ground-stop.jpeg?v=1794608746&w=1920&h=1080",
+          "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+          "image": "https://image.cnbcfm.com/api/v1/image/108575390-1797855913251-gettyimages-2310259827-AFP_E34A3CQ.jpeg?v=1797959810&w=1920&h=1080",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         }
       ]
     },
@@ -375,22 +375,22 @@
       "description": "消费电子、互联网产品、平台生态与新硬件。",
       "items": [
         {
-          "title": "2026 年：The Verge 艺术年",
-          "summary": "2026 年是数据中心遭到强烈抵制的一年，也是苹果成立 50 周年、变态眼镜、马姆达尼市长以及每天看似新的人工智能变革和废话的一年。我们在 The Verge 上合作，为一个关于 3D...",
+          "title": "谷歌将 Pixel 11 价格最高提高 350 美元",
+          "summary": "Tom's Guide 和 Droid Life 早些时候发现，谷歌已经提高了 Pixel 11 系列的价格，其中 512GB 型号从 1,019 美元涨至 1,099 美元。价格上涨...",
           "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&strip=all&crop=0,0,100,100",
-          "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0,0,100,100",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "FCC 第二次批准建立轨道人工智能数据中心",
-          "summary": "该公司第二次获得 FCC 批准建立人工智能数据中心，并获得发射 88,000 颗卫星的许可。",
+          "title": "Plaud 用户的录音、转录和人工智能摘要在最近的一次泄露中被访问",
+          "summary": "该漏洞于 12 月 15 日被发现。",
           "source": "Engadget",
-          "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-          "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+          "image": "https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "年龄保障框架和更新",
@@ -399,16 +399,16 @@
           "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
           "image": "https://devimages-cdn.apple.com/wwdc-services/articles/images/651B2B1D-AA2B-4525-8545-80C08DC9EE60/1024.png",
           "time": "12/24",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "亚马逊的“本土面包”被认为是一种真菌，实际上是面包",
-          "summary": "人类显然将它们误认为是真菌，并将它们储存在土壤中。",
+          "title": "奇异的量子涡旋可以用肥皂泡来建模",
+          "summary": "描述肥皂溶液流过障碍物的数学与量子行为相匹配。",
           "source": "Ars Technica",
-          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1486128235-1152x648.jpg",
-          "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+          "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "11 月新增网络平台",
@@ -417,7 +417,7 @@
           "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
           "image": "https://web.dev/static/blog/web-platform-11-2026/image/cover.png",
           "time": "12/14",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "发货意向：JPEG XL",
@@ -426,7 +426,7 @@
           "url": "https://hacks.mozilla.org/2026/08/intent-to-ship-jpeg-xl/",
           "image": "https://hacks.mozilla.org/wp-content/uploads/2026/08/progressive-stages.avif",
           "time": "08/24",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         }
       ]
     },
@@ -437,21 +437,21 @@
       "items": [
         {
           "title": "Mercedes-AMG GT 55 听起来像 V8，变速像超级跑车，并且零油耗",
-          "summary": "在位于德克萨斯州奥斯汀的一级方程式美洲赛道上，2027 年梅赛德斯-AMG GT 55 4 门轿跑车凭借 AMG 著名的 4.0 升 V8 发动机的明显威胁而颤动。拨入后轮驱动漂移模式...",
+          "summary": "在位于德克萨斯州奥斯汀的一级方程式美洲赛道上，2027 年梅赛德斯-AMG GT 55 4 门轿跑车凭借 AMG 著名的 4.0 升 V8 发动机的明显威胁而颤动。进入后轮驱动漂移模式...",
           "source": "The Verge",
           "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "“Neue Klasse”回归的背后是宝马设计师，而不是营销人员",
-          "summary": "宝马设计总监阿德里安·范·霍伊东克 (Adrian van Hooydonk) 解释了为什么团队重新使用了一个定义了公司历史转折点的名字。",
+          "title": "中国的飞行汽车梦想遭遇重大障碍",
+          "summary": "Aridge 否认大规模裁员，而 X3-F 未能实现 2026 年目标，工程师转向六座 A868 项目。",
           "source": "Motor1",
-          "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
-          "image": "https://cdn.motor1.com/images/mgl/E6PRQw/s3/bmw-neue-klasse-ev-concept.jpg",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification/",
+          "image": "https://cdn.motor1.com/images/mgl/ZnleZ2/s3/xpeng-aeroht-land-aircraft-carrier.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "中国的电动汽车如何成为美国的生存威胁",
@@ -460,16 +460,16 @@
           "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/27",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "现代汽车因悬架部件破裂召回近 15,000 辆汽车",
-          "summary": "此次召回针对现代 Palisade、Ioniq 6 N 和 Genesis GV60 车型，因为后下控制臂的铸造材料存在缺陷。",
+          "title": "斯巴鲁将在日本市场淘汰 35 年后的 Impreza",
+          "summary": "日本规格的斯巴鲁翼豹 (Subaru Impreza) 将于 2027 年夏季停止生产，由于 SUV 优先，经销商的库存使该铭牌暂时保持活力。",
           "source": "Motor1",
-          "url": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models/",
-          "image": "https://cdn.motor1.com/images/mgl/koGZOB/s3/best-new-evs-2026-hyundai-ioniq-6-n.jpg",
+          "url": "https://www.motor1.com/news/820593/subaru-impreza-japan-production-end/",
+          "image": "https://cdn.motor1.com/images/mgl/YAbnZe/s3/subaru-impreza-sti-performance-edition-jdm.jpg",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "欧洲最终制造出了世界一流的电动汽车——但美国人会为此付出代价吗？",
@@ -478,16 +478,16 @@
           "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
           "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100",
           "time": "12/26",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "“设计在哪里？”迈凯伦的前设计老板对 Slate 并不感兴趣",
-          "summary": "弗兰克·斯蒂芬森 (Frank Stephenson) 设计了一些世界上最具标志性的汽车，但 Slate 的极简皮卡让他想知道这些设计的去向。",
+          "title": "随着贸易战升级，特朗普对加拿大汽车征收 35% 的关税",
+          "summary": "更高的关税打击了加拿大制造的车辆和零部件中的非美国成分，但具体时间仍取决于联邦公报的通知。",
           "source": "Motor1",
-          "url": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design/",
-          "image": "https://cdn.motor1.com/images/mgl/L36byl/s3/slate-truck.jpg",
+          "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/",
+          "image": "https://cdn.motor1.com/images/mgl/QeG8ZZ/s3/dodge-charger-challenger-and-chrysler-300-production-at-brampton-assemly-plant.jpg",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         }
       ]
     },
@@ -497,13 +497,31 @@
       "description": "主机、PC、移动游戏、产业新闻与玩家文化。",
       "items": [
         {
+          "title": "美泰公布 2027 年 DC 漫画人物史诗阵容",
+          "summary": "美泰已经重新获得了 DC 庞大的英雄和恶棍多元宇宙的版权，他们将通过展示涵盖从绝对宇宙到 DCU 的所有内容的史诗般的新人物阵容来拉开 2027 年的序幕。",
+          "source": "IGN",
+          "url": "https://www.ign.com/articles/mattel-reveals-an-epic-lineup-of-dc-comics-figures-for-2027",
+          "image": "https://assets-prd.ignimgs.com/2027/01/01/dc-figures-mattel-blogroll-1798811386150.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
+          "title": "2027 年 1 月发布的最热门新游戏",
+          "summary": "这是新的一年的开始，通常来说，一月是新版本发布的稀少月份。随着节日的尘埃落定，以及许多大型游戏将在二月和三月发布，这个月是小型游戏在事情变得忙碌之前大放异彩的月份。这并不意味着没有任何...",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/",
+          "image": "https://www.gamespot.com/wp-content/uploads/2026/12/January-2027-games.jpg?w=300",
+          "time": "01/01",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
           "title": "索尼起诉美国政府要求全额退还关税",
           "summary": "索尼正在对美国政府采取法律行动，以获得全额关税退款。",
           "source": "IGN",
           "url": "https://www.ign.com/articles/sony-sues-us-government-to-get-full-tariff-refund-back",
           "image": "https://assets-prd.ignimgs.com/2026/12/31/trump-main-1798739040706.jpg",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "Epic 本周免费赠送《收获日 3》",
@@ -512,7 +530,7 @@
           "url": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
           "image": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
           "time": "06/18",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "为什么《GTA 6》玩家相信 Rockstar 很快就会添加一个选项切换来减少晕影效果",
@@ -521,7 +539,7 @@
           "url": "https://www.ign.com/articles/toggle-reduce-gta-6-vignette-effect",
           "image": "https://assets-prd.ignimgs.com/2026/12/31/ultimate-edition-safehouse-vehicles-03-1798731542162.jpg",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "PlayStation Plus 2027 年 1 月免费游戏揭晓",
@@ -530,25 +548,7 @@
           "url": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/",
           "image": "https://www.gamespot.com/wp-content/uploads/2026/12/PS-Plus-January.jpg?w=300",
           "time": "12/30",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
-        },
-        {
-          "title": "如果皇帝真的醒了怎么办？我们询问了 3 位《战锤 40,000》传说专家，这可能会是什么样子，以及接下来会发生什么",
-          "summary": "皇帝真的会醒来吗？我们询问了《战锤 40,000》三位顶尖的传说专家。",
-          "source": "IGN",
-          "url": "https://www.ign.com/articles/what-if-the-emperor-actually-woke-up-we-asked-3-warhammer-40000-lore-experts-what-that-might-look-like-and-what-might-happen-next",
-          "image": "https://assets-prd.ignimgs.com/2026/12/31/emperor-main-1798718313410.jpg",
-          "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
-        },
-        {
-          "title": "塞尔达传说电影导演：预告片和所有重大内容揭晓",
-          "summary": "当大多数人都在休假一周享受节日乐趣时，任天堂放弃了一个新的直接主题，完全围绕即将上映的塞尔达传说电影。这是自 1993 年臭名昭著的《超级马里奥兄弟》电影以来，任天堂首部真人改编作品，...",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
-          "image": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Movie-1.jpg?w=300",
-          "time": "12/22",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         }
       ]
     },
@@ -564,7 +564,7 @@
           "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
           "image": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器",
@@ -573,7 +573,7 @@
           "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
           "image": "https://blog.github.com/changelog-social/improvements.jpg",
           "time": "12/27",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "超越预填充解码：通过 TEPD 分解扩展开放权重多模式 LLM",
@@ -582,16 +582,16 @@
           "url": "https://blog.cloudflare.com/tepd-disaggregation/",
           "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HRKC25689X276V1CN1VY.png",
           "time": "12/24",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "Show HN：PhotoBomb3D – 打印任何图像并将其折叠成 3D 立方体",
+          "title": "告诉 HN：Cloudflare 因一名客户的网络钓鱼而导致我们的平台下线",
           "summary": "开发方向有一条新动态，适合继续跟进原文细节。",
           "source": "Hacker News",
-          "url": "https://henrygetz.github.io/PhotoBomb3D/",
+          "url": "https://news.ycombinator.com/item?id=51150910",
           "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "确保量子时代 Android 网络连接的安全",
@@ -600,7 +600,7 @@
           "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
           "image": "https://developer.android.com/static/blog/assets/Strapi_12_28_26_1_c4a6059682_GxRNt.webp",
           "time": "12/30",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "Swift 的新增功能：2026 年 12 月版",
@@ -609,7 +609,7 @@
           "url": "https://www.swift.org/blog/whats-new-in-swift-december-2026/",
           "image": "https://www.swift.org/apple-touch-icon-180x180.png",
           "time": "12/18",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         }
       ]
     },
@@ -619,13 +619,13 @@
       "description": "影像、城市、效率工具、文化消费和日常灵感。",
       "items": [
         {
-          "title": "新玩意 258｜少数派的编辑们最近买了啥？",
-          "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新...",
+          "title": "本周看什么 | 最近值得一看的 9 部作品",
+          "summary": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环...",
           "source": "少数派",
-          "url": "https://sspai.com/post/122084",
-          "image": "https://rssfile.sspai.com/2026/4/23/article/c2b080ab-cf08-9c5a-70ef-54a7bfa9d530.png?imageMogr2/auto-orient/ignore-error/1",
-          "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://sspai.com/post/122079",
+          "image": "https://rssfile.sspai.com/2026/12/31/article/2ecc7bc8-007c-9637-95a3-c2487cfeaf60.png?imageMogr2/auto-orient/ignore-error/1",
+          "time": "01/01",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "在哪里可以找到空健身器材的重量",
@@ -634,16 +634,16 @@
           "url": "https://lifehacker.com/health/how-to-find-how-much-an-empty-gym-machine-weighs?utm_medium=RSS",
           "image": "https://lifehacker.com/imagery/articles/01MB6XKF0DM9N37W5CQPFVTQ2Z/hero-image.jpg",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "告别 2026，用这些数据回顾这一年",
-          "summary": "一起来看看你在这些数字载体上留下的痕迹吧。 查看全文",
+          "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+          "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新...",
           "source": "少数派",
-          "url": "https://sspai.com/post/121840",
-          "image": "https://rssfile.sspai.com/2026/12/30/article/dbd1cb65-0101-5c98-0b38-eefe8a5f7ff8.jpeg?imageMogr2/auto-orient/ignore-error/1",
+          "url": "https://sspai.com/post/122084",
+          "image": "https://rssfile.sspai.com/2026/4/23/article/c2b080ab-cf08-9c5a-70ef-54a7bfa9d530.png?imageMogr2/auto-orient/ignore-error/1",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "现在是投资 Sonos 音响系统的时候了",
@@ -652,16 +652,16 @@
           "url": "https://lifehacker.com/tech/sonos-arc-ultra-soundbar-sale-december-2026?utm_medium=RSS",
           "image": "https://lifehacker.com/imagery/articles/01JWH1TY8HJFY6FX4W7MGHZCDK/hero-image.png",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "城市漫游指南：在神户、在山与海之间散步",
-          "summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力...",
+          "title": "告别 2026，用这些数据回顾这一年",
+          "summary": "一起来看看你在这些数字载体上留下的痕迹吧。 查看全文",
           "source": "少数派",
-          "url": "https://sspai.com/post/121822",
-          "image": "https://rssfile.sspai.com/2026/12/28/6449064ee105b3bf21ccc00641eed2f7.jpeg?imageMogr2/auto-orient/ignore-error/1",
+          "url": "https://sspai.com/post/121840",
+          "image": "https://rssfile.sspai.com/2026/12/30/article/dbd1cb65-0101-5c98-0b38-eefe8a5f7ff8.jpeg?imageMogr2/auto-orient/ignore-error/1",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "我最喜欢的 Bose ANC 耳塞现立减 75 美元",
@@ -670,7 +670,7 @@
           "url": "https://lifehacker.com/tech/my-favorite-bose-anc-earbuds-deal-december-2026?utm_medium=RSS",
           "image": "https://lifehacker.com/imagery/articles/01KS0VT5E35EH1RAF27VSK3WAB/hero-image.png",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         }
       ]
     },
@@ -680,6 +680,51 @@
       "description": "动画、漫画、声优、二次元文化和新番动态。",
       "items": [
         {
+          "title": "蓝盒子第 2 季 – 第 12 集",
+          "summary": "我们可以让这些孩子一起享受快乐的情人节，并假设一切最终都会顺利。",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gN5/cms/episode-review.5/245364/blue-box-s2-ep-12.png.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
+          "title": "《少年球拍》第 1-3 卷漫画评论",
+          "summary": "这是一个出色的体育故事，它以应有的分量来对待失忆症，而不是作为一种比喻。",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/review/shonen-racket/volumes-1-3/.244850",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gH7/cms/review.2/244850/shonenracketcover.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
+          "title": "配音演员榎木纯也宣布与东京电视台播音员竹崎由香结婚",
+          "summary": "柔术海战之声板取雄二元旦宣布结婚",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-junya-enoki-announce-marriage-to-tv-tokyo-announcer-yuka-takezaki/.245384",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gIK/cms/interest.3/245384/enoki-junya-dec-2026.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
+          "title": "配音演员林恩宣布结婚",
+          "summary": "《高达之声：来自水星的魔女》的米奥林宣布结婚……但不是与苏莱塔的声音一之濑佳奈",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI9/cms/interest.3/245383/lynn-sept-2026.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
+          "title": "配音演员河濑真纪宣布结婚",
+          "summary": "《僵尸之地传奇之声》的绀野顺子在手写信中宣布结婚",
+          "source": "Anime News Network",
+          "url": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
+          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gGG/cms/interest.3/245382/kawase-maki-oct-2025.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
+        },
+        {
           "title": "悼念",
           "summary": "致2026年离开我们的人们",
           "source": "Anime News Network",
@@ -687,51 +732,6 @@
           "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHE/cms/news.10/245151/depositphotos-644419636-l.jpg",
           "time": "01/01",
           "fetchedAt": "2027-01-01T06:40:28.394Z"
-        },
-        {
-          "title": "LONA 原创动画第 1 期 4 分钟直播",
-          "summary": "Wit Studio 制作的动画将于四月首次亮相，由 HIDIVE 进行流媒体播放",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gLH/youtube/Ne7K61aXGmU.jpg",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
-        },
-        {
-          "title": "前 NMB48 偶像山本沙耶香宣布结婚",
-          "summary": "歌手在新年到来前宣布结婚",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/interest/2026-12-31/former-nmb48-idol-sayaka-yamamoto-announces-marriage/.245358",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gHD/cms/interest.3/245358/yamamoto-sayaka-dec-2026.jpg",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
-        },
-        {
-          "title": "真人版《城市猎人 2》将于 4 月 10 日在 Netflix 上播出",
-          "summary": "三位主演回归，白木启一郎执导续集",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gI8/cms/news.10/245365/20270101-img01-819x1024.jpg",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
-        },
-        {
-          "title": "烟囱镇：时间冻结动漫电影评论",
-          "summary": "我毫不羞愧地说，在这部所谓的儿童电影的最后二十分钟里，我一直在抽泣。",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/review/chimney-town/frozen-in-time/anime-film/.244288",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gKG/cms/review.2/244288/chimney-town-frozen-in-time-promo.jpg",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
-        },
-        {
-          "title": "摇滚乐队 Unison Square Garden 结束三月音乐会回归",
-          "summary": "主唱/吉他手斋藤浩介、贝司手田渊智也在鼓手铃木隆雄的情况下演出",
-          "source": "Anime News Network",
-          "url": "https://www.animenewsnetwork.com/news/2026-12-31/rock-band-unison-square-garden-returns-from-hiatus-with-march-concerts/.245362",
-          "image": "https://www.animenewsnetwork.com/thumbnails/crop600x315gK6/cms/news.9/236845/unison-square-garden.jpg",
-          "time": "01/01",
-          "fetchedAt": "2026-12-31T23:28:46.150Z"
         }
       ]
     },
@@ -775,13 +775,13 @@
       "description": "摄影技巧、人物、人像、风景、器材和后期灵感。",
       "items": [
         {
-          "title": "开源、售价 79 美元的 Osmocam 声称是“世界上最小的电影摄影机”",
-          "summary": "科技公司 Osmo 正在开发一款开源电影摄影机 Osmocam。该相机售价仅为 79 美元，被称为“世界上最小的电影摄影机”。如果 Charmera 有 SDK，那么它就像 Kodak...",
+          "title": "我希望每个品牌在 2027 年推出一款相机",
+          "summary": "2026 年对于相机来说是伟大的一年。索尼 a7R VI、索尼 FX5、佳能 EOS R8 II、富士 X-T6 和尼康 Z70 只是今年推出的优秀产品中的一小部分。但 2027 年呢...",
           "source": "PetaPixel",
-          "url": "https://petapixel.com/2026/12/31/open-source-79-osmocam-claims-to-be-the-worlds-smallest-cinema-camera/",
-          "image": "https://petapixel.com/assets/uploads/2026/12/osmocam-1.jpg",
-          "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "url": "https://petapixel.com/2027/01/01/one-camera-i-want-every-brand-to-launch-in-2027/",
+          "image": "https://petapixel.com/assets/uploads/2027/01/camera-wishes-2027-featured-1600x840.jpg",
+          "time": "01/02",
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "ToupTek推出四款全新GX系列天文相机",
@@ -790,34 +790,34 @@
           "url": "https://www.diyphotography.net/touptek-introduces-four-new-gx-series-astronomy-cameras/",
           "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/touptek-gx-camera-cover-300x169.jpg",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "SmugMug 增加了对内容凭据的支持",
-          "summary": "SmugMug 即将迎来新年，对其平台进行了相当大的更新。该公司增加了对兼容照片和视频文件的内容凭证的支持。 [ 阅读更多 ]",
+          "title": "两款索尼 G Master 变焦镜头位居 2026 年最畅销镜头榜首",
+          "summary": "除了列出 2026 年 10 款最畅销数码相机之外，日本主要照片零售商 Map Camera 还分享了今年最受欢迎的镜头。该列表反映了摄影师对变焦镜头便利性的重视程度。 [ 阅读更多 ...",
           "source": "PetaPixel",
-          "url": "https://petapixel.com/2026/12/31/smugmug-adds-support-for-content-credentials/",
-          "image": "https://petapixel.com/assets/uploads/2026/12/smugmug-content-credentials.jpg",
+          "url": "https://petapixel.com/2027/01/01/two-sony-g-master-zooms-lead-the-list-of-best-selling-lenses-in-2026/",
+          "image": "https://petapixel.com/assets/uploads/2026/12/map-best-selling-lenses-2026-featured.jpg",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "尼康最稀有的长焦镜头之一即将在日本出售",
-          "summary": "日本零售商 Map Camera 上架了一款罕见的栃木尼康 300mm T2.2 长焦镜头。据报道，这款 7.5 公斤的广播镜头是仅生产了约 35 枚的镜头之一，计划于 2026 年 ...",
+          "summary": "日本零售商 Map Camera 上架了一款罕见的栃木尼康 300mm T2.2 长焦镜头。据报道，这款 7.5 公斤的广播镜头是仅生产了 35 枚左右的镜头之一，计划于 2026 年...",
           "source": "DIY Photography",
           "url": "https://www.diyphotography.net/rare-tochigi-nikon-300mm-t22-lens/",
           "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/Untitled-300x169.jpg",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
-          "title": "尼康能承担七年旗舰周期吗？",
-          "summary": "当尼康 Z9 于 2021 年 10 月上市时，它重新设定了人们对旗舰无反光镜相机功能的期望。五年后，它的长寿已从荣誉徽章转变为战略责任。 [ 阅读更多 ]",
+          "title": "通过这些相机和摄影装备优惠开启 2027 年",
+          "summary": "2027 年进入摄影领域并不一定意味着立即花一大笔钱购买相机系统。无论您是在寻找第一台可互换镜头相机、为视频和社交内容进行简单的设置，还是探索航空和动作摄影，都有很多方法可以开始使用功...",
           "source": "PetaPixel",
-          "url": "https://petapixel.com/2026/12/31/can-nikon-afford-a-seven-year-flagship-cycle/",
-          "image": "https://petapixel.com/assets/uploads/2026/12/nikon-7-year-flagship-cycle-featured.jpg",
+          "url": "https://petapixel.com/2027/01/01/start-2027-with-these-camera-and-photography-gear-deals/",
+          "image": "https://petapixel.com/assets/uploads/2026/12/Deals-Dec-31-2026-PetaPixel-Cover.jpg",
           "time": "01/01",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         },
         {
           "title": "高尔夫艺术：亚当·格兰兹曼镜头下的大师赛",
@@ -826,7 +826,7 @@
           "url": "https://www.diyphotography.net/the-art-of-golf-the-masters-through-the-lens-of-adam-glanzman/",
           "image": "https://www.diyphotography.net/wp-content/uploads/2026/12/Adam-Glanzman-masters02-300x200.jpg",
           "time": "12/31",
-          "fetchedAt": "2027-01-01T06:40:28.394Z"
+          "fetchedAt": "2027-01-01T19:45:26.386Z"
         }
       ]
     }
